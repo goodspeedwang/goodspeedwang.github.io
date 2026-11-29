@@ -28,7 +28,8 @@
     "enable": true,
     "drug_name": "伏立康唑片（匹纳普）","generic_name": "伏立康唑",
     "specification": "200mg/片","dosage": {"per_time": "1片","times": ["07:30"]},
-    "tags": ["必须准时吃"],"notes": "医生要求每天 7:30 准时服，餐前1小时或餐后1小时空腹服（早餐6:00后约1.5小时，符合餐后1小时空腹要求）。已按医嘱停掉晚上那次"
+    "tags": ["必须准时吃"],"notes": "医生要求每天 7:30 准时服，餐前1小时或餐后1小时空腹服（早餐6:00后约1.5小时，符合餐后1小时空腹要求）。已按医嘱停掉晚上那次",
+    "purchase": {"price": 89.8,"quantity": 16,"specification": "200mg","date": "2026-11-29","from": "美团"}
   },{
     "enable": true,
     "drug_name": "水飞蓟宾葡甲胺片","generic_name": "水飞蓟宾",
