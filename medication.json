@@ -52,5 +52,11 @@
     "specification": "250mg/片","dosage": {"per_time": "1片","times": ["06:00","12:00","16:00"]},
     "tags": ["必须吃", "护胆"],"notes": "改善胆汁淤积，防止胆汁淤积引起的肝损伤。饭后服用，温水送服",
     "purchase": {"price": 60.17,"quantity": 48,"specification": "250mg","date": "2026-11-27","from": "京东"}
+  },{
+    "enable": true,
+    "drug_name": "莫匹罗星软膏","generic_name": "百多邦",
+    "specification": "0.3g","dosage": {"per_time": "1片","times": ["08:00"]},
+    "tags": ["外用", "消炎抗菌"],"notes": "局部外用，涂于患处（切勿口服）",
+    "purchase": {"price": 29.23,"quantity": 48,"specification": "150g","date": "2026-12-01","from": "中日"}
   }
 ]
