@@ -99,17 +99,9 @@
             margin-right: 6px;
         }
         .med-stock { font-size: 11px; color: #94a3b8; }
-        .med-stock.urgent {
+        .med-stock.expired {
             color: #e74c3c;
             font-weight: bold;
-            animation: stockBlink 1s ease-in-out infinite;
-        }
-        @keyframes stockBlink {
-            0%, 100% { opacity: 1; }
-            50% { opacity: 0.25; }
-        }
-        @media (prefers-reduced-motion: reduce) {
-            .med-stock.urgent { animation: none; }
         }
 
         .tag-must {
@@ -361,10 +353,22 @@
                 return unitAmt + unit + "×" + count + "=" + total + unit;
             }
 
+            // 把 300mg / 15g / 1.5g 统一换算成 mg
+            function amountInMg(text) {
+                if (!text) return null;
+                var m = String(text).match(/([\d.]+)\s*(μg|ug|mg|g)/i);
+                if (!m) return null;
+                var n = parseFloat(m[1]);
+                var u = m[2].toLowerCase();
+                if (u === "g") return n * 1000;
+                if (u === "μg" || u === "ug") return n / 1000;
+                return n;
+            }
+
             // 根据 purchase 与每日用量推算预计吃完日期
             function buildStockHint(drug) {
                 var p = drug.purchase;
-                if (!p || !p.date || !p.quantity) return null;
+                if (!p || !p.date) return null;
                 var times = (drug.dosage && drug.dosage.times) || [];
                 var perTime = drug.dosage && drug.dosage.per_time;
                 if (!times.length || !perTime) return null;
@@ -378,7 +382,19 @@
                 }
                 var daily = count * times.length;
                 if (!daily) return null;
-                var days = Math.ceil(p.quantity / daily);
+                var unit = perTime.replace(/[\d.半]/g, "") || "片";
+                var pkgMg = amountInMg(p.specification);
+                var perMg = amountInMg(drug.specification);
+                var totalUnits, stockText;
+                if (pkgMg !== null && perMg !== null && pkgMg > perMg) {
+                    totalUnits = pkgMg / perMg;
+                    stockText = "备货" + p.specification;
+                } else {
+                    if (!p.quantity) return null;
+                    totalUnits = p.quantity;
+                    stockText = "备货" + p.quantity + unit;
+                }
+                var days = Math.ceil(totalUnits / daily);
                 var dm = p.date.match(/^(\d{4})-(\d{1,2})-(\d{1,2})$/);
                 if (!dm) return null;
                 var d = new Date(parseInt(dm[1], 10), parseInt(dm[2], 10) - 1, parseInt(dm[3], 10));
@@ -386,10 +402,9 @@
                 var now = new Date();
                 var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
                 var daysLeft = Math.round((d - today) / 86400000);
-                var unit = perTime.replace(/[\d.半]/g, "") || "片";
                 return {
-                    text: "备货" + p.quantity + unit + "，约" + days + "天 · " + (d.getMonth() + 1) + "月" + d.getDate() + "日吃完",
-                    urgent: daysLeft < 3
+                    text: stockText + "，约" + days + "天 · " + (d.getMonth() + 1) + "月" + d.getDate() + "日吃完",
+                    expired: daysLeft <= 0
                 };
             }
 
@@ -445,7 +460,7 @@
                 var stockHint = occurrence === 1 ? buildStockHint(drug) : null;
                 if (stockHint) {
                     var stock = document.createElement("span");
-                    stock.className = "med-stock" + (stockHint.urgent ? " urgent" : "");
+                    stock.className = "med-stock" + (stockHint.expired ? " expired" : "");
                     stock.textContent = " · " + stockHint.text;
                     note.appendChild(stock);
                 }
