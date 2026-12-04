@@ -23,7 +23,8 @@
     "enable": true,
     "drug_name": "整肠生（地衣芽孢杆菌）","generic_name": "地衣芽孢杆菌",
     "specification": "250mg/粒","dosage": {"per_time": "2粒","times": ["06:00","12:00","16:00"]},
-    "tags": ["护肠道"],"notes": "调节肠道菌群（用温水/凉水送服）"
+    "tags": ["护肠道"],"notes": "调节肠道菌群（用温水/凉水送服）",
+    "purchase": {"price": 31.45,"quantity": 48,"specification": "250mg","date": "2026-12-04","from": "京东"}
   },{
     "enable": true,
     "drug_name": "伏立康唑片（匹纳普）","generic_name": "伏立康唑",
