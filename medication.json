@@ -18,7 +18,7 @@
     "drug_name": "ASMETON®（阿斯美）","generic_name": "阿斯美",
     "specification": "片","dosage": {"per_time": "2片","times": ["06:00","12:00","16:00"]},
     "tags": ["止咳平喘"],"notes": "咳嗽喘时吃（没咳嗽可不吃）",
-    "purchase": {"price": 31,"quantity": 60,"specification": "片","date": "2026-11-27","from": "美团"}
+    "purchase": {"price": 30.66,"quantity": 60,"specification": "片","date": "2026-12-05","from": "京东"}
   },{
     "enable": true,
     "drug_name": "整肠生（地衣芽孢杆菌）","generic_name": "地衣芽孢杆菌",
