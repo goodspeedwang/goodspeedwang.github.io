@@ -4,7 +4,7 @@
     "specification": "10mg/片","dosage": {"per_time": "1片","times": ["05:30"]},
     "tags": ["必须吃", "护胃"],"notes": "整片吞服，早餐（6:00）前20-30分钟空腹服，吃完隔20-30分钟再进餐"
   },{
-    "enable": true,
+    "enable": false,
     "drug_name": "双环醇片（百葵诺）","generic_name": "双环醇",
     "specification": "25mg/片","dosage": {"per_time": "1片","times": ["06:00"]},
     "tags": ["必须吃", "护肝·降酶"],"notes": "保肝降酶。与水飞蓟宾不是同一种药，别互相替代"
