@@ -321,16 +321,25 @@
             var STORAGE_KEY = "medication_checked_v10";
             var DATE_KEY = "medication_date_v10";
 
-            function todayStr() {
+            // 页面加载时缓存当天日期，避免多次调用 new Date()
+            var CACHED_TODAY = (function () {
                 var d = new Date();
                 return d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate();
-            }
+            })();
+            function todayStr() { return CACHED_TODAY; }
 
             // 根据标签文字映射原 HTML 的彩色样式
             function tagClass(tag) {
                 if (tag.indexOf("必须") !== -1) return "tag-must";
                 if (tag.indexOf("止咳") !== -1 || tag.indexOf("助眠") !== -1 || tag.indexOf("平喘") !== -1) return "tag-as-needed";
                 return "tag-protect";
+            }
+
+            // 从 perTime（如 "2片"、"半片"）中解析数量：半片→0.5，否则取数字
+            function parseCount(perTime) {
+                if (perTime.indexOf("半") !== -1) return 0.5;
+                var cm = perTime.match(/([\d.]+)/);
+                return cm ? parseFloat(cm[1]) : null;
             }
 
             // 由规格(如 0.1g/片) 与每次用量(如 2片 / 半片) 推算单位与总量：0.1g×2=0.2g
@@ -340,14 +349,8 @@
                 if (!am) return "";
                 var unitAmt = parseFloat(am[1]);
                 var unit = am[2];
-                var count;
-                if (perTime.indexOf("半") !== -1) {
-                    count = 0.5;
-                } else {
-                    var cm = perTime.match(/([\d.]+)/);
-                    if (!cm) return "";
-                    count = parseFloat(cm[1]);
-                }
+                var count = parseCount(perTime);
+                if (count === null) return "";
                 if (count === 1) return unitAmt + unit;
                 var total = Math.round(unitAmt * count * 1000) / 1000;
                 return unitAmt + unit + "×" + count + "=" + total + unit;
@@ -372,14 +375,8 @@
                 var times = (drug.dosage && drug.dosage.times) || [];
                 var perTime = drug.dosage && drug.dosage.per_time;
                 if (!times.length || !perTime) return null;
-                var count;
-                if (perTime.indexOf("半") !== -1) {
-                    count = 0.5;
-                } else {
-                    var cm = perTime.match(/([\d.]+)/);
-                    if (!cm) return null;
-                    count = parseFloat(cm[1]);
-                }
+                var count = parseCount(perTime);
+                if (count === null) return null;
                 var daily = count * times.length;
                 if (!daily) return null;
                 var unit = perTime.replace(/[\d.半]/g, "") || "片";
@@ -410,6 +407,9 @@
 
             // 生成单个 med-item
             function buildMedItem(drug, occurrence) {
+                var dosage = drug.dosage || {};
+                var times = dosage.times || [];
+
                 var item = document.createElement("div");
                 item.className = "med-item";
 
@@ -426,15 +426,15 @@
                 var name = document.createElement("span");
                 name.className = "med-name";
                 var nameText = drug.drug_name;
-                if (drug.dosage.times.length > 1) {
+                if (times.length > 1) {
                     nameText += " - 第" + occurrence + "次";
                 }
                 name.textContent = nameText;
 
                 var dose = document.createElement("span");
                 dose.className = "med-dose";
-                var doseText = drug.dosage.per_time;
-                var detail = computeDetail(drug.specification, drug.dosage.per_time);
+                var doseText = dosage.per_time;
+                var detail = computeDetail(drug.specification, dosage.per_time);
                 if (detail) doseText += " (" + detail + ")";
                 dose.textContent = doseText;
 
@@ -443,11 +443,10 @@
 
                 var note = document.createElement("div");
                 note.className = "med-note";
-                var times = (drug.dosage && drug.dosage.times) || [];
-                if (times.length && drug.dosage.per_time) {
+                if (times.length && dosage.per_time) {
                     var summary = document.createElement("span");
                     summary.className = "med-summary";
-                    summary.textContent = "一日" + times.length + "次，每次" + drug.dosage.per_time;
+                    summary.textContent = "一日" + times.length + "次，每次" + dosage.per_time;
                     note.appendChild(summary);
                 }
                 (drug.tags || []).forEach(function (t) {
@@ -476,15 +475,13 @@
             function insertCardSorted(container, card) {
                 var t = card.getAttribute("data-time");
                 var siblings = container.querySelectorAll(".time-card");
-                var inserted = false;
                 for (var i = 0; i < siblings.length; i++) {
                     if (t < siblings[i].getAttribute("data-time")) {
                         container.insertBefore(card, siblings[i]);
-                        inserted = true;
-                        break;
+                        return;
                     }
                 }
-                if (!inserted) container.appendChild(card);
+                container.appendChild(card);
             }
 
             // 根据 JSON 动态生成全部 med-item
