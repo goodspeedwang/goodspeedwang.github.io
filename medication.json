@@ -36,7 +36,7 @@
     "drug_name": "水飞蓟宾葡甲胺片","generic_name": "水飞蓟宾",
     "specification": "50mg/片","dosage": {"per_time": "4片","times": ["08:00","16:00"]},
     "tags": ["必须吃", "护肝·修肝"],"notes": "口服（8:00～16:00）。规格50mg/片，用温凉水送服",
-    "purchase": {"price": 30.39,"quantity": 72,"specification": "50mg","date": "2026-12-02","from": "京东"}
+    "purchase": {"price": 31.1,"quantity": 72,"specification": "50mg","date": "2026-12-12","from": "京东"}
   },{
     "enable": true,
     "drug_name": "碳酸钙D3片(I)（钙尔奇）","generic_name": "碳酸钙D3",
