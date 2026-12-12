@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>在服药品清单</title>
+    <style>
+        body {
+            font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+            max-width: 640px;
+            margin: 24px auto;
+            padding: 0 16px;
+            color: #2c3e50;
+            line-height: 1.8;
+            font-size: 12px;
+        }
+        #list .line { margin-bottom: 2px; }
+        .error { color: #e74c3c; }
+    </style>
+</head>
+<body>
+    <div id="list">加载中…</div>
+    <script>
+        (function () {
+            // 从 specification（如 "10mg/片"、"250mg/粒"、"300mg"）中提取剂量部分
+            function specAmount(spec) {
+                if (!spec) return "";
+                var m = spec.match(/^([\d.]+)\s*(mg|g|μg|ug)/i);
+                return m ? m[1] + m[2] : "";
+            }
+
+            function formatMed(drug) {
+                var times = (drug.dosage && drug.dosage.times) || [];
+                var perTime = (drug.dosage && drug.dosage.per_time) || "";
+                var amount = specAmount(drug.specification);
+                var doseText = "一次 " + perTime + amount;
+                if (times.length) {
+                    doseText += "，一日" + times.length + "次";
+                }
+                if ((drug.tags || []).some(function (t) { return t.indexOf("外用") !== -1; })) {
+                    doseText += "，外用";
+                }
+                return drug.drug_name + "（" + doseText + "）";
+            }
+
+            fetch("medication.json?t=" + Date.now(), { cache: "no-store" })
+                .then(function (r) {
+                    if (!r.ok) throw new Error("HTTP " + r.status);
+                    return r.json();
+                })
+                .then(function (data) {
+                    var list = document.getElementById("list");
+                    list.innerHTML = "";
+                    data
+                        .filter(function (d) { return d.enable === true || d.enable === "true"; })
+                        .forEach(function (d) {
+                            var div = document.createElement("div");
+                            div.className = "line";
+                            div.textContent = formatMed(d);
+                            list.appendChild(div);
+                        });
+                })
+                .catch(function (e) {
+                    document.getElementById("list").textContent =
+                        "加载 medication.json 失败，请通过 HTTP（如 GitHub Pages）访问，不要用 file:// 直接打开。";
+                });
+        })();
+    </script>
+</body>
+</html>
