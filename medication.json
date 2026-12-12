@@ -24,11 +24,11 @@
     "drug_name": "整肠生（地衣芽孢杆菌）","generic_name": "地衣芽孢杆菌",
     "specification": "250mg/粒","dosage": {"per_time": "2粒","times": ["06:00","12:00","16:00"]},
     "tags": ["护肠道"],"notes": "调节肠道菌群（用温水/凉水送服）",
-    "purchase": {"price": 60.9,"quantity": 108,"specification": "250mg","date": "2026-12-11","from": "美团"}
+    "purchase": {"price": 84.63,"quantity": 150,"specification": "250mg","date": "2026-12-11","from": "美团"}
   },{
     "enable": true,
     "drug_name": "伏立康唑片","generic_name": "伏立康唑",
-    "specification": "200mg/片","dosage": {"per_time": "1片","times": ["08:00"]},
+    "specification": "200mg/片","dosage": {"per_time": "1片","times": ["07:30"]},
     "tags": ["必须准时吃"],"notes": "医生要求每天 8:00 准时服，餐前1小时或餐后1小时空腹服（早餐6:00后约1.5小时，符合餐后1小时空腹要求）。已按医嘱停掉晚上那次",
     "purchase": {"price": 187.6,"quantity": 32,"specification": "200mg","date": "2026-12-11","from": "美团"}
   },{
