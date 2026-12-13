@@ -18,30 +18,31 @@
     "drug_name": "ASMETON®（阿斯美）","generic_name": "阿斯美",
     "specification": "片","dosage": {"per_time": "2片","times": ["06:00","12:00","16:00"]},
     "tags": ["止咳平喘"],"notes": "咳嗽喘时吃（没咳嗽可不吃）",
-    "purchase": {"price": 30.66,"quantity": 60,"specification": "片","date": "2026-12-05","from": "京东"}
+    "purchase": {"price": 30.66,"quantity": 60,"specification": "片","date": "2026-12-05","from": "京东","hospital": "33.06/60粒"}
   },{
     "enable": true,
     "drug_name": "整肠生（地衣芽孢杆菌）","generic_name": "地衣芽孢杆菌",
     "specification": "250mg/粒","dosage": {"per_time": "2粒","times": ["06:00","12:00","16:00"]},
     "tags": ["护肠道"],"notes": "调节肠道菌群（用温水/凉水送服）",
-    "purchase": {"price": 60.09,"quantity": 108,"specification": "250mg","date": "2026-12-11","from": "美团"}
+    "purchase": {"price": 60.09,"quantity": 108,"specification": "250mg","date": "2026-12-11","from": "美团","hospital": "30.97/36粒"}
   },{
     "enable": true,
     "drug_name": "伏立康唑片","generic_name": "伏立康唑",
     "specification": "200mg/片","dosage": {"per_time": "1片","times": ["07:30"]},
     "tags": ["必须准时吃"],"notes": "医生要求每天 8:00 准时服，餐前1小时或餐后1小时空腹服（早餐6:00后约1.5小时，符合餐后1小时空腹要求）。已按医嘱停掉晚上那次",
-    "purchase": {"price": 187.6,"quantity": 32,"specification": "200mg","date": "2026-12-11","from": "美团"}
+    "purchase": {"price": 187.6,"quantity": 32,"specification": "200mg","date": "2026-12-11","from": "美团","hospital": "1.822/200mg"}
   },{
     "enable": true,
     "drug_name": "水飞蓟宾葡甲胺片","generic_name": "水飞蓟宾",
     "specification": "50mg/片","dosage": {"per_time": "4片","times": ["08:00","16:00"]},
     "tags": ["必须吃", "护肝·修肝"],"notes": "口服（8:00～16:00）。规格50mg/片，用温凉水送服",
-    "purchase": {"price": 31.1,"quantity": 72,"specification": "50mg","date": "2026-12-12","from": "京东"}
+    "purchase": {"price": 31.1,"quantity": 72,"specification": "50mg","date": "2026-12-12","from": "京东","hospital": "27.8"}
   },{
     "enable": true,
     "drug_name": "碳酸钙D3片(I)（钙尔奇）","generic_name": "碳酸钙D3",
     "specification": "1.5g/片","dosage": {"per_time": "1片","times": ["12:00"]},
-    "tags": ["补钙"],"notes": "午餐后咀嚼或水送服"
+    "tags": ["补钙"],"notes": "午餐后咀嚼或水送服",
+    "purchase": {"hospital": "19.8/盒"}
   },{
     "enable": true,
     "drug_name": "莱博雷生","generic_name": "莱博雷生",
@@ -52,12 +53,24 @@
     "drug_name": "熊去氧胆酸胶囊","generic_name": "俐璟舒",
     "specification": "250mg/片","dosage": {"per_time": "1片","times": ["06:00","12:00","16:00"]},
     "tags": ["必须吃", "护胆"],"notes": "改善胆汁淤积，防止胆汁淤积引起的肝损伤。饭后服用，温水送服",
-    "purchase": {"price": 59,"quantity": 48,"specification": "250mg","date": "2026-12-12","from": "美团"}
+    "purchase": {"price": 59,"quantity": 48,"specification": "250mg","date": "2026-12-12","from": "美团","hospital": "27.97/盒"}
   },{
     "enable": true,
     "drug_name": "莫匹罗星软膏","generic_name": "百多邦",
     "specification": "300mg","dosage": {"per_time": "1片","times": ["08:00"]},
     "tags": ["外用", "消炎抗菌"],"notes": "局部外用，涂于患处（切勿口服）",
-    "purchase": {"price": 29.23,"quantity": 50,"specification": "15g","date": "2026-12-01","from": "中日"}
+    "purchase": {"price": 29.23,"quantity": 50,"specification": "15g","date": "2026-12-01","from": "中日","hospital": "29.23/300mg"}
+  },{
+    "enable": false,
+    "drug_name": "艾司奥美拉唑镁肠溶片","generic_name": "耐信",
+    "specification": "20mg/片","dosage": {"per_time": "1片","times": ["06:00"]},
+    "tags": ["必须吃", "护胃"],"notes": "整片吞服，早餐（6:00）前20-30分钟空腹服，吃完隔20-30分钟再进餐",
+    "purchase": {"hospital": "33.9/盒"}
+  },{
+    "enable": false,
+    "drug_name": "乙酰半胱氨酸","generic_name": "乙酰半胱氨酸",
+    "specification": "200mg/片","dosage": {"per_time": "1片","times": ["06:00"]},
+    "tags": ["止咳化痰"],"notes": "咳嗽痰多时吃（没咳嗽可不吃）",
+    "purchase": {"hospital": "52.41/盒"}
   }
 ]

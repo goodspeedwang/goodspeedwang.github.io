@@ -31,6 +31,7 @@
 | `specification` | string | 采购规格，如 `50mg`、`15g`、`片` |
 | `date` | string | 购买日期，格式 `YYYY-MM-DD`，作为库存计算的起始日 |
 | `from` | string | 购买渠道 |
+| `hospital` | string | 可选。医院/药房价格记录，仅作存档，页面不展示（如 `"33.06/60粒"`） |
 
 ## 3. 页面展示规则
 
