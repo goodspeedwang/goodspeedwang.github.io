@@ -328,6 +328,17 @@
             })();
             function todayStr() { return CACHED_TODAY; }
 
+            // 药品是否生效：enable 为 true，且今天落在 [start_date, end_date]（含首尾）内
+            function isDrugActive(drug) {
+                if (!(drug.enable === true || drug.enable === "true")) return false;
+                if (!drug.start_date && !drug.end_date) return true;
+                var d = new Date();
+                var today = d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2);
+                if (drug.start_date && today < drug.start_date) return false;
+                if (drug.end_date && today > drug.end_date) return false;
+                return true;
+            }
+
             // 根据标签文字映射原 HTML 的彩色样式
             function tagClass(tag) {
                 if (tag.indexOf("必须") !== -1) return "tag-must";
@@ -488,7 +499,7 @@
             function buildCards(data) {
                 var container = document.getElementById("cardsContainer");
                 data.forEach(function (drug) {
-                    if (!(drug.enable === true || drug.enable === "true")) return;
+                    if (!isDrugActive(drug)) return;
                     var times = (drug.dosage && drug.dosage.times) || [];
                     times.forEach(function (time, idx) {
                         var card = container.querySelector('.time-card[data-time="' + time + '"]');
