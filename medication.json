@@ -28,15 +28,15 @@
   },{
     "enable": true,
     "drug_name": "伏立康唑片","generic_name": "伏立康唑",
-    "specification": "200mg/片","dosage": {"per_time": "1片","times": ["07:30"]},
-    "tags": ["必须准时吃"],"notes": "医生要求每天 8:00 准时服，餐前1小时或餐后1小时空腹服（早餐6:00后约1.5小时，符合餐后1小时空腹要求）。已按医嘱停掉晚上那次",
+    "specification": "200mg/片","dosage": {"per_time": "1片","times": ["07:30","19:30"]},
+    "tags": ["必须准时吃"],"notes": "医生要求每天 7:30和 19:30准时服用，餐前1小时或餐后1小时空腹服（早餐6:00后约1.5小时，符合餐后1小时空腹要求）。",
     "purchase": {"price": 187.6,"quantity": 32,"specification": "200mg","date": "2026-12-11","from": "美团","hospital": "1.822/200mg"}
   },{
     "enable": true,
     "drug_name": "水飞蓟宾葡甲胺片","generic_name": "水飞蓟宾",
     "specification": "50mg/片","dosage": {"per_time": "4片","times": ["08:00","16:00"]},
     "tags": ["必须吃", "护肝·修肝"],"notes": "口服（8:00～16:00）。规格50mg/片，用温凉水送服",
-    "purchase": {"price": 31.1,"quantity": 72,"specification": "50mg","date": "2026-12-12","from": "京东","hospital": "27.8"}
+    "purchase": {"price": 31.1,"quantity": 72,"specification": "50mg","date": "2026-12-12","from": "京东","hospital": "27.8/24片/100mg"}
   },{
     "enable": true,
     "drug_name": "碳酸钙D3片(I)（钙尔奇）","generic_name": "碳酸钙D3",
@@ -75,7 +75,7 @@
   },{
     "enable": true, "start_date": "2026-12-15", "end_date": "2026-12-17",
     "drug_name": "地塞米松","generic_name": "醋酸地塞米松片",
-    "specification": "5mg/片","dosage": {"per_time": "5片","times": ["06:00","16:00"]},
+    "specification": "0.75mg/片","dosage": {"per_time": "5片","times": ["06:00","16:00"]},
     "tags": ["化疗预处理","必须吃","防皮疹"],"notes": "美曲塞注射前1天、当天、后1天常规预处理，需连续按时服用不可随意停服。建议餐后服用（如早饭后08:30，避开07:30空腹伏立康唑），注意监测血糖波动。"
   }
 ]
