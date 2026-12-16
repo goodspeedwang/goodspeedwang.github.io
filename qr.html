@@ -45,18 +45,18 @@
     .page {
       position: relative;
       z-index: 1;
-      max-width: 880px;
+      max-width: 720px;
       margin: 0 auto;
-      padding: 28px 24px 40px;
+      padding: 24px 24px 32px;
     }
 
     .intro {
       text-align: center;
-      margin-bottom: 24px;
+      margin-bottom: 20px;
     }
     .intro h1 {
       margin: 0;
-      font-size: clamp(26px, 4.5vw, 38px);
+      font-size: clamp(24px, 4.5vw, 34px);
       font-weight: 700;
       letter-spacing: -0.03em;
       line-height: 1.1;
@@ -66,40 +66,25 @@
       color: transparent;
     }
     .intro p {
-      margin: 8px 0 0;
+      margin: 6px 0 0;
       font-size: 14px;
       color: var(--text-secondary);
-    }
-
-    .section + .section { margin-top: 28px; }
-
-    .section-head {
-      margin-bottom: 12px;
-      padding-left: 4px;
-    }
-    .section-head h2 {
-      margin: 0;
-      font-size: 15px;
-      font-weight: 600;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      color: var(--accent);
     }
 
     .cards {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 16px;
+      gap: 18px;
     }
 
     .card {
       display: flex;
+      flex-direction: column;
       align-items: center;
-      gap: 18px;
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 16px 20px;
+      padding: 16px;
       backdrop-filter: saturate(180%) blur(20px);
       -webkit-backdrop-filter: saturate(180%) blur(20px);
       transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1),
@@ -116,9 +101,9 @@
     }
 
     .qr-well {
-      flex: 0 0 auto;
-      width: 120px;
-      height: 120px;
+      width: 100%;
+      max-width: 240px;
+      aspect-ratio: 1 / 1;
       padding: 8px;
       background: #fff;
       border-radius: 12px;
@@ -131,23 +116,26 @@
       border-radius: 4px;
     }
 
+    .card .info {
+      margin-top: 12px;
+      text-align: center;
+    }
     .card .info h3 {
       margin: 0;
-      font-size: 17px;
+      font-size: 16px;
       font-weight: 600;
       letter-spacing: -0.01em;
     }
     .card .info p {
-      margin: 6px 0 0;
-      font-size: 13px;
-      line-height: 1.4;
+      margin: 4px 0 0;
+      font-size: 12px;
       color: var(--text-secondary);
     }
 
     @media (max-width: 560px) {
-      .page { padding: 20px 16px 32px; }
-      .cards { grid-template-columns: 1fr; gap: 12px; }
-      .section + .section { margin-top: 20px; }
+      .page { padding: 18px 16px 24px; }
+      .cards { grid-template-columns: 1fr; gap: 14px; }
+      .qr-well { max-width: 260px; }
     }
   </style>
 </head>
@@ -155,56 +143,47 @@
   <div class="page">
     <div class="intro">
       <h1>Scan to Connect</h1>
-      <p>Scan with your phone camera to reach us instantly.</p>
+      <p>Point your phone camera at any code below.</p>
     </div>
 
-    <section class="section">
-      <div class="section-head"><h2>Goodspeed</h2></div>
-      <div class="cards">
-        <article class="card">
-          <div class="qr-well">
-            <img src="static/img/qr/business.goodspeed.png" alt="WeChat QR code for Goodspeed" />
-          </div>
-          <div class="info">
-            <h3>WeChat</h3>
-            <p>Add us on WeChat</p>
-          </div>
-        </article>
-        <article class="card">
-          <div class="qr-well">
-            <img src="static/img/qr/alipay.goodspeed.png" alt="Alipay QR code for Goodspeed" />
-          </div>
-          <div class="info">
-            <h3>Alipay</h3>
-            <p>Pay or add on Alipay</p>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="section-head"><h2>Tomato</h2></div>
-      <div class="cards">
-        <article class="card">
-          <div class="qr-well">
-            <img src="static/img/qr/business.tomata.png" alt="WeChat QR code for Tomato" />
-          </div>
-          <div class="info">
-            <h3>WeChat</h3>
-            <p>Add us on WeChat</p>
-          </div>
-        </article>
-        <article class="card">
-          <div class="qr-well">
-            <img src="static/img/qr/alipay.tomato.png" alt="Alipay QR code for Tomato" />
-          </div>
-          <div class="info">
-            <h3>Alipay</h3>
-            <p>Pay or add on Alipay</p>
-          </div>
-        </article>
-      </div>
-    </section>
+    <div class="cards">
+      <article class="card">
+        <div class="qr-well">
+          <img src="static/img/qr/wechat.goodspeed.qr.png" alt="WeChat QR code for Goodspeed" />
+        </div>
+        <div class="info">
+          <h3>Goodspeed · WeChat</h3>
+          <p>Scan to add on WeChat</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="qr-well">
+          <img src="static/img/qr/alipay.goodspeed.qr.png" alt="Alipay QR code for Goodspeed" />
+        </div>
+        <div class="info">
+          <h3>Goodspeed · Alipay</h3>
+          <p>Scan to pay or add</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="qr-well">
+          <img src="static/img/qr/wechat.tomato.qr.png" alt="WeChat QR code for Tomato" />
+        </div>
+        <div class="info">
+          <h3>Tomato · WeChat</h3>
+          <p>Scan to add on WeChat</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="qr-well">
+          <img src="static/img/qr/alipay.tomato.qr.png" alt="Alipay QR code for Tomato" />
+        </div>
+        <div class="info">
+          <h3>Tomato · Alipay</h3>
+          <p>Scan to pay or add</p>
+        </div>
+      </article>
+    </div>
   </div>
 </body>
 </html>
