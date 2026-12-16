@@ -1,9 +1,1276 @@
 <!DOCTYPE html>
-<html>
+<html lang="zh-CN">
 <head>
-  <title>Hello</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>屿光 ISLE｜把日常过成值得收藏的风景</title>
+  <meta name="description" content="屿光 ISLE 是一间关于设计、旅行与日常美学的线上策展空间。每次访问，都会遇见一辑新的灵感。" />
+  <meta name="keywords" content="屿光,ISLE,生活美学,设计灵感,旅行手记,策展,个人主页" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <meta name="theme-color" content="#0b0d0c" />
+  <meta name="color-scheme" content="dark" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="屿光 ISLE" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:url" content="https://goodspeedwang.github.io/" />
+  <meta property="og:title" content="屿光 ISLE｜把日常过成值得收藏的风景" />
+  <meta property="og:description" content="关于空间、器物与声音的线上策展空间。把日常过成值得收藏的风景。" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="屿光 ISLE｜把日常过成值得收藏的风景" />
+  <meta name="twitter:description" content="关于空间、器物与声音的线上策展空间。每次访问，都会遇见一辑新的灵感。" />
+  <link rel="canonical" href="https://goodspeedwang.github.io/" />
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "屿光 ISLE",
+    "alternateName": "ISLE 灵感策展",
+    "url": "https://goodspeedwang.github.io/",
+    "description": "屿光 ISLE 是一间关于设计、旅行与日常美学的线上策展空间，收集空间、器物与声音里的灵感片段。",
+    "inLanguage": "zh-CN",
+    "publisher": {
+      "@type": "Person",
+      "name": "goodspeedwang",
+      "url": "https://goodspeedwang.github.io/"
+    }
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #0b0d0c;
+      --bg-soft: #111412;
+      --panel: rgba(255, 255, 255, 0.045);
+      --line: rgba(255, 255, 255, 0.12);
+      --text: #f6f1e8;
+      --muted: #aaa59b;
+      --accent: #e7ba76;
+      --accent-rgb: 231, 186, 118;
+      --max: 1200px;
+      --radius: 22px;
+      --serif: "Songti SC", "STSong", "Noto Serif SC", "Source Han Serif SC", Georgia, "Times New Roman", serif;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      min-width: 320px;
+      overflow-x: hidden;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--sans);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      pointer-events: none;
+      background:
+        radial-gradient(circle at 16% 10%, rgba(var(--accent-rgb), 0.14), transparent 34%),
+        radial-gradient(circle at 84% 18%, rgba(126, 153, 141, 0.13), transparent 36%),
+        linear-gradient(180deg, #0b0d0c 0%, #0e100e 48%, #0a0c0b 100%);
+    }
+
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      opacity: 0.14;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.38'/%3E%3C/svg%3E");
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; }
+    svg { display: block; }
+    ::selection { background: rgba(var(--accent-rgb), 0.34); color: #fff; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+
+    .skip-link {
+      position: fixed;
+      top: -60px;
+      left: 16px;
+      z-index: 999;
+      padding: 10px 16px;
+      border-radius: 10px;
+      background: var(--accent);
+      color: #17130d;
+      font-size: 13px;
+      transition: top 0.2s ease;
+    }
+    .skip-link:focus { top: 12px; }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+      background: rgba(10, 12, 11, 0.72);
+      -webkit-backdrop-filter: blur(18px) saturate(140%);
+      backdrop-filter: blur(18px) saturate(140%);
+    }
+
+    .header-inner {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 14px clamp(20px, 4vw, 56px);
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-right: auto;
+    }
+
+    .brand-mark {
+      position: relative;
+      width: 36px;
+      height: 36px;
+      flex: none;
+      border: 1px solid rgba(var(--accent-rgb), 0.55);
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+    }
+    .brand-mark::before {
+      content: "";
+      width: 13px;
+      height: 13px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 18px rgba(var(--accent-rgb), 0.7);
+    }
+    .brand-mark::after {
+      content: "";
+      position: absolute;
+      width: 22px;
+      height: 22px;
+      border: 1px solid rgba(var(--accent-rgb), 0.34);
+      border-radius: 50%;
+      transform: translate(6px, -6px);
+    }
+
+    .brand-copy strong {
+      display: block;
+      font-family: var(--serif);
+      font-size: 17px;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      line-height: 1.25;
+    }
+    .brand-copy small {
+      display: block;
+      color: var(--muted);
+      font-size: 9px;
+      letter-spacing: 0.28em;
+      line-height: 1.4;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      color: #c9c4bb;
+      font-size: 13px;
+    }
+    .nav a { position: relative; padding: 6px 0; white-space: nowrap; }
+    .nav a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 100%;
+      bottom: 0;
+      height: 1px;
+      background: var(--accent);
+      transition: right 0.25s ease;
+    }
+    .nav a:hover::after { right: 0; }
+
+    .header-actions { display: flex; align-items: center; gap: 12px; }
+    .issue-pill {
+      padding: 6px 12px;
+      border: 1px solid rgba(var(--accent-rgb), 0.32);
+      border-radius: 999px;
+      color: var(--accent);
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      white-space: nowrap;
+    }
+    .shuffle-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 38px;
+      padding: 0 14px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.035);
+      color: var(--text);
+      font-size: 12px;
+      cursor: pointer;
+      transition: border-color 0.2s ease, background 0.2s ease, transform 0.2s ease;
+    }
+    .shuffle-btn:hover {
+      transform: translateY(-1px);
+      border-color: rgba(var(--accent-rgb), 0.45);
+      background: rgba(var(--accent-rgb), 0.1);
+    }
+    .shuffle-btn svg { width: 14px; height: 14px; }
+
+    .hero {
+      position: relative;
+      min-height: calc(100vh - 68px);
+      display: flex;
+      align-items: center;
+      padding: clamp(68px, 9vw, 124px) 0 clamp(76px, 8vw, 110px);
+      overflow: hidden;
+    }
+    .hero-grid {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+      background-size: 72px 72px;
+      -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.72), transparent 86%);
+      mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.72), transparent 86%);
+    }
+
+    .hero-inner {
+      position: relative;
+      width: 100%;
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 0 clamp(20px, 4vw, 56px);
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(320px, 0.95fr);
+      align-items: center;
+      gap: clamp(40px, 6vw, 90px);
+    }
+
+    .eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0;
+      color: var(--accent);
+      font-size: 11px;
+      letter-spacing: 0.22em;
+    }
+    .eyebrow .dot {
+      width: 6px;
+      height: 6px;
+      flex: none;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 12px rgba(var(--accent-rgb), 0.9);
+    }
+
+    .hero h1 {
+      margin: 18px 0 24px;
+      font-family: var(--serif);
+      font-size: clamp(44px, 6.2vw, 86px);
+      font-weight: 500;
+      line-height: 1.16;
+      letter-spacing: -0.02em;
+      white-space: pre-line;
+      text-wrap: balance;
+    }
+    .lead {
+      max-width: 590px;
+      margin: 0;
+      color: #c6c1b8;
+      font-size: clamp(15px, 1.5vw, 18px);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 34px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 50px;
+      padding: 0 24px;
+      border: 1px solid transparent;
+      border-radius: 999px;
+      font-size: 14px;
+      letter-spacing: 0.04em;
+      cursor: pointer;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease, background 0.22s ease;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #17130d;
+      font-weight: 600;
+      box-shadow: 0 16px 42px rgba(var(--accent-rgb), 0.18);
+    }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 20px 50px rgba(var(--accent-rgb), 0.28); }
+    .btn-ghost {
+      border-color: var(--line);
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--text);
+    }
+    .btn-ghost:hover { border-color: rgba(var(--accent-rgb), 0.45); background: rgba(var(--accent-rgb), 0.08); }
+
+    .hero-meta {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+      max-width: 600px;
+      margin: 52px 0 0;
+      padding: 22px 0 0;
+      border-top: 1px solid var(--line);
+    }
+    .hero-meta dt { color: var(--muted); font-size: 11px; letter-spacing: 0.16em; }
+    .hero-meta dd {
+      margin: 7px 0 0;
+      font-family: var(--serif);
+      font-size: 18px;
+      color: #f3eee5;
+    }
+
+    .hero-visual {
+      position: relative;
+      min-height: 480px;
+      display: grid;
+      place-items: center;
+    }
+    .orb-scene { position: relative; width: min(100%, 480px); aspect-ratio: 1; }
+    .orb-glow {
+      position: absolute;
+      inset: 8%;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(var(--accent-rgb), 0.24), transparent 64%);
+      filter: blur(8px);
+    }
+    .orb {
+      position: absolute;
+      inset: 17%;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 27%, rgba(255, 255, 255, 0.7), rgba(var(--accent-rgb), 0.6) 17%, rgba(103, 86, 61, 0.44) 43%, rgba(14, 17, 15, 0.96) 73%);
+      box-shadow: inset -30px -30px 64px rgba(0, 0, 0, 0.58), 0 40px 90px rgba(0, 0, 0, 0.46);
+      animation: float 8s ease-in-out infinite;
+    }
+    .orb::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 50%;
+    }
+    .orb-shine {
+      position: absolute;
+      left: 20%;
+      top: 17%;
+      width: 28%;
+      height: 16%;
+      border-radius: 50%;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.62), transparent);
+      filter: blur(6px);
+      transform: rotate(-24deg);
+    }
+    .ring {
+      position: absolute;
+      border: 1px solid rgba(var(--accent-rgb), 0.28);
+      border-radius: 50%;
+    }
+    .ring-one { inset: 8% 0 18% 8%; transform: rotate(-18deg); }
+    .ring-two { inset: 20% -4% 4% 14%; border-color: rgba(255, 255, 255, 0.12); transform: rotate(22deg); }
+    .float-note {
+      position: absolute;
+      z-index: 2;
+      padding: 14px 18px;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: rgba(18, 21, 19, 0.74);
+      -webkit-backdrop-filter: blur(12px);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.28);
+    }
+    .float-note span { display: block; color: var(--muted); font-size: 9px; letter-spacing: 0.22em; }
+    .float-note strong {
+      display: block;
+      margin-top: 4px;
+      font-family: var(--serif);
+      font-size: 20px;
+      font-weight: 500;
+    }
+    .note-top { top: 12%; right: 2%; }
+    .note-bottom { bottom: 12%; left: 0; }
+    .star {
+      position: absolute;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 14px var(--accent);
+    }
+    .star-a { top: 26%; left: 14%; }
+    .star-b { top: 68%; right: 12%; width: 3px; height: 3px; opacity: 0.7; }
+    .star-c { top: 46%; right: 3%; width: 4px; height: 4px; opacity: 0.55; }
+
+    .scroll-hint {
+      position: absolute;
+      left: 50%;
+      bottom: 26px;
+      transform: translateX(-50%);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--muted);
+      font-size: 10px;
+      letter-spacing: 0.22em;
+    }
+    .scroll-hint span {
+      width: 1px;
+      height: 30px;
+      background: linear-gradient(var(--accent), transparent);
+    }
+
+    .section {
+      position: relative;
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: clamp(80px, 10vw, 132px) clamp(20px, 4vw, 56px);
+    }
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 40px;
+      margin-bottom: 36px;
+    }
+    .section-kicker { margin: 0 0 12px; color: var(--accent); font-size: 11px; letter-spacing: 0.24em; }
+    .section h2 {
+      margin: 0;
+      font-family: var(--serif);
+      font-size: clamp(30px, 4vw, 50px);
+      font-weight: 500;
+      line-height: 1.25;
+      text-wrap: balance;
+    }
+    .section-desc { max-width: 430px; margin: 0; color: var(--muted); font-size: 14px; }
+
+    .filters { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 28px; }
+    .filter-chip {
+      padding: 8px 16px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: transparent;
+      color: var(--muted);
+      font-size: 12px;
+      cursor: pointer;
+      transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+    }
+    .filter-chip:hover { color: var(--text); border-color: rgba(var(--accent-rgb), 0.45); }
+    .filter-chip.is-active {
+      border-color: rgba(var(--accent-rgb), 0.5);
+      background: rgba(var(--accent-rgb), 0.14);
+      color: var(--accent);
+    }
+
+    .card-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+    .story-card {
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.055), rgba(255, 255, 255, 0.018));
+      transition: transform 0.3s ease, border-color 0.3s ease;
+      animation: rise 0.65s both;
+    }
+    .story-card:nth-child(2) { animation-delay: 80ms; }
+    .story-card:nth-child(3) { animation-delay: 160ms; }
+    .story-card:hover { transform: translateY(-6px); border-color: rgba(var(--accent-rgb), 0.42); }
+    .card-art { position: relative; height: 200px; overflow: hidden; }
+    .card-art::before {
+      content: "";
+      position: absolute;
+      inset: -40%;
+      background:
+        radial-gradient(circle at 30% 25%, rgba(var(--accent-rgb), 0.44), transparent 35%),
+        radial-gradient(circle at 72% 62%, rgba(126, 153, 141, 0.32), transparent 38%);
+      transform: rotate(-8deg);
+    }
+    .art-space { background: linear-gradient(135deg, #1c2320, #0f1110); }
+    .art-object { background: linear-gradient(135deg, #252019, #111210); }
+    .art-sound { background: linear-gradient(135deg, #181e24, #101112); }
+    .art-index {
+      position: absolute;
+      top: 16px;
+      left: 18px;
+      font-family: var(--serif);
+      font-size: 13px;
+      letter-spacing: 0.14em;
+      color: rgba(255, 255, 255, 0.72);
+    }
+    .art-shape {
+      position: absolute;
+      top: 38px;
+      right: 26px;
+      width: 130px;
+      height: 130px;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      border-radius: 50%;
+    }
+    .art-shape::after {
+      content: "";
+      position: absolute;
+      inset: 22px;
+      border: 1px solid rgba(var(--accent-rgb), 0.36);
+      border-radius: 50%;
+    }
+    .card-body { padding: 24px; }
+    .card-tag { margin: 0 0 8px; color: var(--accent); font-size: 11px; letter-spacing: 0.18em; }
+    .card-body h3 {
+      margin: 0 0 10px;
+      font-family: var(--serif);
+      font-size: 24px;
+      font-weight: 500;
+      line-height: 1.4;
+    }
+    .card-body p:last-child { margin: 0; color: var(--muted); font-size: 14px; }
+
+    .quote-section { padding-top: 0; }
+    .quote-panel {
+      position: relative;
+      overflow: hidden;
+      padding: clamp(38px, 6vw, 76px);
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      background:
+        radial-gradient(circle at 85% 15%, rgba(var(--accent-rgb), 0.13), transparent 40%),
+        rgba(255, 255, 255, 0.035);
+    }
+    .quote-panel::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 30px;
+      bottom: 30px;
+      width: 2px;
+      background: linear-gradient(transparent, var(--accent), transparent);
+    }
+    .quote-mark {
+      position: absolute;
+      right: 40px;
+      top: -30px;
+      font-family: Georgia, serif;
+      font-size: 180px;
+      line-height: 1;
+      color: rgba(var(--accent-rgb), 0.1);
+      pointer-events: none;
+    }
+    .quote-text {
+      position: relative;
+      max-width: 900px;
+      margin: 0;
+      font-family: var(--serif);
+      font-size: clamp(24px, 3.5vw, 44px);
+      font-weight: 500;
+      line-height: 1.5;
+      text-wrap: balance;
+    }
+    .quote-author { position: relative; margin: 20px 0 0; color: var(--muted); font-size: 13px; letter-spacing: 0.08em; }
+    .quote-actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      margin-top: 34px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 12px;
+    }
+    .text-btn {
+      border: 0;
+      background: none;
+      color: var(--accent);
+      font-size: 12px;
+      cursor: pointer;
+      padding: 6px 0;
+    }
+    .text-btn:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      align-items: center;
+      gap: clamp(40px, 7vw, 90px);
+    }
+    .about-copy p:not(.section-kicker) { max-width: 560px; margin: 18px 0 0; color: var(--muted); font-size: 15px; }
+    .link-arrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 22px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid rgba(var(--accent-rgb), 0.45);
+      color: var(--accent);
+      font-size: 14px;
+    }
+    .link-arrow:hover { gap: 12px; }
+
+    .about-stats {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--line);
+    }
+    .stat {
+      min-height: 150px;
+      padding: 30px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      background: var(--bg-soft);
+    }
+    .stat strong {
+      font-family: var(--serif);
+      font-size: clamp(34px, 5vw, 56px);
+      font-weight: 500;
+      line-height: 1.1;
+      color: var(--accent);
+    }
+    .stat span { margin-top: 8px; color: var(--muted); font-size: 12px; letter-spacing: 0.12em; }
+    .stat-note {
+      grid-column: 1 / -1;
+      margin: 0;
+      padding: 20px 30px;
+      background: #0e100f;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .link-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+    .link-card {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      min-height: 150px;
+      padding: 24px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.03);
+      transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+    }
+    .link-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(var(--accent-rgb), 0.4);
+      background: rgba(var(--accent-rgb), 0.06);
+    }
+    .link-card span { color: var(--accent); font-size: 11px; letter-spacing: 0.18em; }
+    .link-card strong { font-family: var(--serif); font-size: 20px; font-weight: 500; }
+    .link-card small { margin-top: auto; color: var(--muted); font-size: 11px; letter-spacing: 0.14em; }
+
+    .site-footer { margin-top: 40px; border-top: 1px solid var(--line); }
+    .footer-inner {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 36px clamp(20px, 4vw, 56px) 46px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    .footer-brand { font-family: var(--serif); color: var(--text); letter-spacing: 0.18em; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 18px; }
+    .footer-links a:hover { color: var(--accent); }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-14px); }
+    }
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(16px); }
+      to { opacity: 1; transform: none; }
+    }
+
+    @media (max-width: 1024px) {
+      .hero-inner { grid-template-columns: 1fr; gap: 20px; }
+      .hero-visual { min-height: 390px; }
+      .orb-scene { width: min(100%, 400px); }
+      .card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .link-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .about-grid { grid-template-columns: 1fr; }
+      .section-head { align-items: flex-start; flex-direction: column; gap: 16px; }
+    }
+
+    @media (max-width: 760px) {
+      .header-inner { flex-wrap: wrap; gap: 12px; padding: 12px 18px; }
+      .nav { order: 3; width: 100%; justify-content: space-between; gap: 18px; overflow-x: auto; padding-top: 6px; }
+      .nav a { font-size: 12px; }
+      .issue-pill { display: none; }
+      .hero { padding-top: 56px; }
+      .hero-inner { padding: 0 20px; }
+      .hero-visual { min-height: 320px; }
+      .orb-scene { width: min(100%, 350px); }
+      .hero-meta { gap: 12px; margin-top: 38px; }
+      .hero-meta dd { font-size: 16px; }
+      .card-grid { grid-template-columns: 1fr; }
+      .quote-panel { padding: 32px 24px; }
+      .quote-mark { right: 12px; font-size: 120px; }
+      .footer-inner { align-items: flex-start; flex-direction: column; }
+    }
+
+    @media (max-width: 480px) {
+      .brand-copy small { display: none; }
+      .shuffle-btn { width: 38px; height: 38px; padding: 0; }
+      .shuffle-btn span { display: none; }
+      .hero-actions .btn { width: 100%; }
+      .hero-meta { grid-template-columns: 1fr 1fr; }
+      .hero-meta div:last-child { grid-column: 1 / -1; }
+      .about-stats { grid-template-columns: 1fr 1fr; }
+      .stat { min-height: 120px; padding: 22px; }
+      .link-grid { grid-template-columns: 1fr; }
+      .float-note { padding: 10px 12px; border-radius: 12px; }
+      .float-note strong { font-size: 17px; }
+      .note-top { top: 8%; right: 0; }
+      .note-bottom { bottom: 8%; left: 0; }
+      .scroll-hint { display: none; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
 </head>
 <body>
-  Hello Page
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <span class="sr-only" data-live aria-live="polite"></span>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="屿光 ISLE 首页">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-copy"><strong>屿光</strong><small>ISLE STUDIO</small></span>
+      </a>
+
+      <nav class="nav" aria-label="主导航">
+        <a href="#top">首页</a>
+        <a href="#curated">策展</a>
+        <a href="#notes">手记</a>
+        <a href="#about">关于</a>
+        <a href="#explore">更多</a>
+      </nav>
+
+      <div class="header-actions">
+        <span class="issue-pill" data-edition-label>第 01 辑</span>
+        <button class="shuffle-btn" id="shuffleBtn" type="button" aria-label="换一辑灵感">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M16 3h5v5" /><path d="M4 20 21 3" /><path d="M21 16v5h-5" /><path d="m15 15 6 6" /><path d="m4 4 5 5" />
+          </svg>
+          <span>换一辑</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span><span data-edition-name>岛屿来信 · 第 01 辑</span></p>
+          <h1 id="hero-title" data-title>把日常过成
+值得收藏的风景</h1>
+          <p class="lead" data-lead>在光与风之间，留一小块空地给喜欢的事物。屿光为你策展空间、器物与声音，让普通的一天也有值得回望的细节。</p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#curated">开始浏览 <span aria-hidden="true">→</span></a>
+            <button class="btn btn-ghost" type="button" data-next-quote>抽一句今日手记</button>
+          </div>
+
+          <dl class="hero-meta">
+            <div><dt>本期主题</dt><dd data-theme-label>留白</dd></div>
+            <div><dt>适合</dt><dd data-mood>慢读</dd></div>
+            <div><dt>更新</dt><dd data-date>2026.12.16</dd></div>
+          </dl>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="orb-scene">
+            <div class="orb-glow"></div>
+            <div class="ring ring-one"></div>
+            <div class="ring ring-two"></div>
+            <div class="orb"><span class="orb-shine"></span></div>
+            <span class="star star-a"></span>
+            <span class="star star-b"></span>
+            <span class="star star-c"></span>
+            <div class="float-note note-top"><span>CURATED</span><strong data-visual-count>03</strong></div>
+            <div class="float-note note-bottom"><span>KEYWORD</span><strong data-visual-keyword>留白</strong></div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-hint" aria-hidden="true"><span></span>向下探索</div>
+    </section>
+
+    <section class="section curated" id="curated" aria-labelledby="curated-title">
+      <div class="section-head">
+        <div>
+          <p class="section-kicker">01 / SELECTED</p>
+          <h2 id="curated-title">本期精选策展</h2>
+        </div>
+        <p class="section-desc">从空间、器物与声音里，挑选值得慢下来凝视的片段。点击标签，切换你想看的内容。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="策展分类筛选">
+        <button class="filter-chip is-active" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="filter-chip" type="button" data-filter="space" aria-pressed="false">空间</button>
+        <button class="filter-chip" type="button" data-filter="object" aria-pressed="false">器物</button>
+        <button class="filter-chip" type="button" data-filter="sound" aria-pressed="false">声音</button>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="story-card" data-card data-category="space">
+          <div class="card-art art-space"><span class="art-index">01</span><span class="art-shape"></span></div>
+          <div class="card-body">
+            <p class="card-tag" data-card-tag>空间</p>
+            <h3 data-card-title>住在光里的人</h3>
+            <p data-card-desc>一套把晨光放在第一位的房间，木色、亚麻与安静的器物彼此照应。</p>
+          </div>
+        </article>
+        <article class="story-card" data-card data-category="object">
+          <div class="card-art art-object"><span class="art-index">02</span><span class="art-shape"></span></div>
+          <div class="card-body">
+            <p class="card-tag" data-card-tag>器物</p>
+            <h3 data-card-title>一只杯子的漫长早晨</h3>
+            <p data-card-desc>从温热到微凉，日常器物的性格，往往藏在被反复使用的痕迹里。</p>
+          </div>
+        </article>
+        <article class="story-card" data-card data-category="sound">
+          <div class="card-art art-sound"><span class="art-index">03</span><span class="art-shape"></span></div>
+          <div class="card-body">
+            <p class="card-tag" data-card-tag>声音</p>
+            <h3 data-card-title>雨停之前的城市</h3>
+            <p data-card-desc>耳机里的一段环境声，把拥挤的街道重新折叠成可以散步的地方。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section quote-section" id="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title" class="sr-only">今日手记</h2>
+      <div class="quote-panel">
+        <div class="quote-mark" aria-hidden="true">“</div>
+        <p class="quote-text" data-quote>好的生活不是把每一格填满，而是知道在哪里留白。</p>
+        <p class="quote-author" data-quote-author>—— 岛屿手记 / 01</p>
+        <div class="quote-actions">
+          <span data-quote-index>手记 01 / 06</span>
+          <button class="text-btn" type="button" data-next-quote>再抽一句 ↗</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="about-grid">
+        <div class="about-copy">
+          <p class="section-kicker">02 / ABOUT</p>
+          <h2 id="about-title">一间给灵感留位置的小岛</h2>
+          <p>屿光 ISLE 收集设计、旅行与日常美学里的微小亮点。这里没有标准答案，只有一些被认真看见的房间、物件、声音和瞬间。</p>
+          <p>每一次到访，页面都会换上一辑新的策展。愿这点轻微的变化，提醒你：熟悉的生活里，也一直有新的风景。</p>
+          <a class="link-arrow" href="nav.html">打开工具导航 <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="about-stats">
+          <div class="stat" data-stat><strong data-stat-value>128</strong><span data-stat-label>灵感片段</span></div>
+          <div class="stat" data-stat><strong data-stat-value>24</strong><span data-stat-label>美学手记</span></div>
+          <div class="stat" data-stat><strong data-stat-value>06</strong><span data-stat-label>主题策展</span></div>
+          <div class="stat" data-stat><strong data-stat-value>∞</strong><span data-stat-label>可能的日常</span></div>
+          <p class="stat-note" data-stat-note>数据会随每辑策展轻微变化，只为让每次到访都有一点新鲜。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section explore" id="explore" aria-labelledby="explore-title">
+      <div class="section-head">
+        <div>
+          <p class="section-kicker">03 / EXPLORE</p>
+          <h2 id="explore-title">顺着光，继续往前</h2>
+        </div>
+        <p class="section-desc">一些仍在生长的小角落：声音、影像、轨迹，以及常用工具。</p>
+      </div>
+      <div class="link-grid">
+        <a class="link-card" href="music/"><span>01</span><strong>声音档案</strong><small>MUSIC ARCHIVE</small></a>
+        <a class="link-card" href="radio/"><span>02</span><strong>电台频率</strong><small>RADIO ROOM</small></a>
+        <a class="link-card" href="jogging/"><span>03</span><strong>跑步轨迹</strong><small>JOGGING LOG</small></a>
+        <a class="link-card" href="nav.html"><span>04</span><strong>工具导航</strong><small>QUICK NAV</small></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span class="footer-brand">屿光 ISLE</span>
+      <span>把日常过成值得收藏的风景。</span>
+      <div class="footer-links">
+        <a href="#top">回到顶部</a>
+        <a href="nav.html">导航</a>
+        <a href="photo/">相册</a>
+        <a href="iptv/">IPTV</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+
+      var editions = [
+        {
+          name: '岛屿来信 · 第 01 辑',
+          short: '第 01 辑',
+          title: '把日常过成\n值得收藏的风景',
+          lead: '在光与风之间，留一小块空地给喜欢的事物。屿光为你策展空间、器物与声音，让普通的一天也有值得回望的细节。',
+          theme: '留白',
+          mood: '慢读',
+          visualCount: '03',
+          visualKeyword: '留白',
+          quote: '好的生活不是把每一格填满，而是知道在哪里留白。',
+          quoteAuthor: '—— 岛屿手记 / 01',
+          quoteIndex: '手记 01 / 06',
+          accent: '#e7ba76',
+          accentRgb: '231, 186, 118',
+          cards: [
+            { category: 'space', tag: '空间', title: '住在光里的人', desc: '一套把晨光放在第一位的房间，木色、亚麻与安静的器物彼此照应。' },
+            { category: 'object', tag: '器物', title: '一只杯子的漫长早晨', desc: '从温热到微凉，日常器物的性格，往往藏在被反复使用的痕迹里。' },
+            { category: 'sound', tag: '声音', title: '雨停之前的城市', desc: '耳机里的一段环境声，把拥挤的街道重新折叠成可以散步的地方。' }
+          ],
+          stats: [
+            { value: '128', label: '灵感片段' },
+            { value: '24', label: '美学手记' },
+            { value: '06', label: '主题策展' },
+            { value: '∞', label: '可能的日常' }
+          ],
+          statNote: '数据会随每辑策展轻微变化，只为让每次到访都有一点新鲜。'
+        },
+        {
+          name: '晨间漫游 · 第 02 辑',
+          short: '第 02 辑',
+          title: '让清晨慢一点\n让光先抵达',
+          lead: '从一杯热茶到一段未读完的文字，早晨不必急着给出答案。把节奏放轻，让光先抵达你，也抵达那些被搁置的小愿望。',
+          theme: '清晨',
+          mood: '散步',
+          visualCount: '05',
+          visualKeyword: '微光',
+          quote: '所谓新的开始，不过是愿意再认真地看一眼昨天。',
+          quoteAuthor: '—— 岛屿手记 / 02',
+          quoteIndex: '手记 02 / 06',
+          accent: '#9fc7b5',
+          accentRgb: '159, 199, 181',
+          cards: [
+            { category: 'space', tag: '空间', title: '窗边的第一束光', desc: '不急着拉开全部窗帘，让清晨以一条细线的形式，慢慢落在桌面上。' },
+            { category: 'object', tag: '器物', title: '一只陶碗的温度', desc: '手作的釉面并不完美，却刚好盛得住一碗热粥和一个安静的开始。' },
+            { category: 'sound', tag: '声音', title: '早市还没有醒来', desc: '卷帘门、自行车铃与远处传来的叫卖，是一天最温柔的序曲。' }
+          ],
+          stats: [
+            { value: '132', label: '灵感片段' },
+            { value: '26', label: '美学手记' },
+            { value: '07', label: '主题策展' },
+            { value: '∞', label: '可能的日常' }
+          ],
+          statNote: '这一辑收集了 05 个清晨片段，适合在出门前用三分钟读完。'
+        },
+        {
+          name: '远行之前 · 第 03 辑',
+          short: '第 03 辑',
+          title: '把远方折叠进\n一个安静的午后',
+          lead: '不一定非要启程才算远行。翻开一本陌生的书，听一段来自海边的录音，午后的房间也会慢慢长出地平线。',
+          theme: '远方',
+          mood: '出发',
+          visualCount: '07',
+          visualKeyword: '地平线',
+          quote: '远方并不在地图尽头，它常常藏在你愿意停留的那一分钟里。',
+          quoteAuthor: '—— 岛屿手记 / 03',
+          quoteIndex: '手记 03 / 06',
+          accent: '#c7a7d8',
+          accentRgb: '199, 167, 216',
+          cards: [
+            { category: 'space', tag: '空间', title: '一张靠窗的旧桌子', desc: '桌角被磨得发亮，像某位旅人刚离开，还留着一杯没有喝完的咖啡。' },
+            { category: 'object', tag: '器物', title: '行李箱里的薄毯', desc: '它见过山路、夜车与陌生城市的清晨，折叠起来仍像一小块故乡。' },
+            { category: 'sound', tag: '声音', title: '海风经过白窗帘', desc: '闭上眼睛就能到达海边，哪怕窗外只是二楼的梧桐树。' }
+          ],
+          stats: [
+            { value: '119', label: '灵感片段' },
+            { value: '22', label: '美学手记' },
+            { value: '06', label: '主题策展' },
+            { value: '∞', label: '可能的日常' }
+          ],
+          statNote: '每一段声音都标注了坐标，你可以把它当作一张看不见的地图。'
+        },
+        {
+          name: '器物志 · 第 04 辑',
+          short: '第 04 辑',
+          title: '器物记得\n每一次被珍惜的瞬间',
+          lead: '杯子、台灯、旧书与木椅，沉默地陪我们度过许多日子。它们不说话，却替我们保存了那些几乎被忘记的瞬间。',
+          theme: '器物',
+          mood: '整理',
+          visualCount: '04',
+          visualKeyword: '手感',
+          quote: '被认真使用过的东西，会慢慢长出自己的光。',
+          quoteAuthor: '—— 岛屿手记 / 04',
+          quoteIndex: '手记 04 / 06',
+          accent: '#d6a98f',
+          accentRgb: '214, 169, 143',
+          cards: [
+            { category: 'space', tag: '空间', title: '书桌上的小小秩序', desc: '把常用的物件放在伸手可及的地方，秩序便不再是需要维持的规则。' },
+            { category: 'object', tag: '器物', title: '一把有包浆的木椅', desc: '磨损不是旧，而是时间留下的签名，证明它曾被长久地偏爱。' },
+            { category: 'sound', tag: '声音', title: '翻书与放杯的间隙', desc: '那些细微的响动，像房间的呼吸，提醒你并不孤单。' }
+          ],
+          stats: [
+            { value: '141', label: '灵感片段' },
+            { value: '28', label: '美学手记' },
+            { value: '08', label: '主题策展' },
+            { value: '∞', label: '可能的日常' }
+          ],
+          statNote: '本辑的灵感来自 12 件旧物，以及它们背后不愿被整理掉的故事。'
+        },
+        {
+          name: '夜航记 · 第 05 辑',
+          short: '第 05 辑',
+          title: '在夜色里\n为灵感留一盏灯',
+          lead: '夜晚适合把白天的声音调低一点。留一盏灯给未完成的想法，也留一点安静给自己，让思绪像夜航的船慢慢靠岸。',
+          theme: '夜色',
+          mood: '独处',
+          visualCount: '06',
+          visualKeyword: '微光',
+          quote: '夜色从不催促谁，它只是安静地替所有答案留出新的一页。',
+          quoteAuthor: '—— 岛屿手记 / 05',
+          quoteIndex: '手记 05 / 06',
+          accent: '#8ea9d8',
+          accentRgb: '142, 169, 216',
+          cards: [
+            { category: 'space', tag: '空间', title: '只开一盏灯的房间', desc: '把光收拢到一小片桌面，世界就退到远处，思路反而变得清晰。' },
+            { category: 'object', tag: '器物', title: '深夜的玻璃水杯', desc: '冰块轻碰杯壁的声音，像一句简短而清醒的回答。' },
+            { category: 'sound', tag: '声音', title: '城市减速之后', desc: '远处车流、楼上灯光与键盘的轻响，组成一张适合独处的唱片。' }
+          ],
+          stats: [
+            { value: '126', label: '灵感片段' },
+            { value: '25', label: '美学手记' },
+            { value: '07', label: '主题策展' },
+            { value: '∞', label: '可能的日常' }
+          ],
+          statNote: '推荐在夜里阅读：页面光色会随这一辑自动调成更柔和的蓝。'
+        },
+        {
+          name: '山谷回声 · 第 06 辑',
+          short: '第 06 辑',
+          title: '听见风穿过\n没有说完的话',
+          lead: '有些话不必说完，风会替我们带走一半。走进田野、山谷与空旷处，让那些悬在心里的句子，慢慢有了回声。',
+          theme: '回声',
+          mood: '倾听',
+          visualCount: '09',
+          visualKeyword: '回声',
+          quote: '自然从不急着回答，它只是把你的声音还给你，让你听得更清楚。',
+          quoteAuthor: '—— 岛屿手记 / 06',
+          quoteIndex: '手记 06 / 06',
+          accent: '#b8c98f',
+          accentRgb: '184, 201, 143',
+          cards: [
+            { category: 'space', tag: '空间', title: '长满草的旧台阶', desc: '无人刻意打理的角落，反而保存着最自在的秩序与季节的痕迹。' },
+            { category: 'object', tag: '器物', title: '被风吹亮的石头', desc: '它的形状并不奇特，却刚好适合握在手心，陪你走完一段下坡路。' },
+            { category: 'sound', tag: '声音', title: '山谷里的迟疑', desc: '一句问候被回声递回来时，已经变成了另一种温柔的语气。' }
+          ],
+          stats: [
+            { value: '137', label: '灵感片段' },
+            { value: '27', label: '美学手记' },
+            { value: '09', label: '主题策展' },
+            { value: '∞', label: '可能的日常' }
+          ],
+          statNote: '本辑收录了 09 段自然声，建议戴上耳机，把音量调到刚好听见风。'
+        }
+      ];
+
+      var STORAGE_KEY = 'isle-last-edition';
+      var live = document.querySelector('[data-live]');
+      var current = 0;
+      var quoteCursor = 0;
+      var activeFilter = 'all';
+
+      function getStoredIndex() {
+        try {
+          var value = parseInt(localStorage.getItem(STORAGE_KEY), 10);
+          return Number.isFinite(value) ? value : -1;
+        } catch (e) {
+          return -1;
+        }
+      }
+
+      function storeIndex(index) {
+        try { localStorage.setItem(STORAGE_KEY, String(index)); } catch (e) {}
+      }
+
+      function randomIndex(length, exclude) {
+        if (length <= 1) return 0;
+        var index = 0;
+        if (window.crypto && window.crypto.getRandomValues) {
+          var values = new Uint32Array(1);
+          window.crypto.getRandomValues(values);
+          index = values[0] % length;
+        } else {
+          index = Math.floor(Math.random() * length);
+        }
+        if (index === exclude) {
+          index = (index + 1 + Math.floor(Math.random() * (length - 1))) % length;
+        }
+        return index;
+      }
+
+      function setText(selector, value) {
+        document.querySelectorAll(selector).forEach(function (element) {
+          element.textContent = value;
+        });
+      }
+
+      function applyFilter() {
+        document.querySelectorAll('[data-card]').forEach(function (card) {
+          var visible = activeFilter === 'all' || card.getAttribute('data-category') === activeFilter;
+          card.hidden = !visible;
+        });
+      }
+
+      function setQuote(index, announce) {
+        var item = editions[index];
+        if (!item) return;
+        quoteCursor = index;
+        setText('[data-quote]', item.quote);
+        setText('[data-quote-author]', item.quoteAuthor);
+        setText('[data-quote-index]', item.quoteIndex);
+        if (announce && live) live.textContent = '已抽取新的手记';
+      }
+
+      function applyEdition(index, announce) {
+        var item = editions[index];
+        if (!item) return;
+
+        current = index;
+        document.documentElement.style.setProperty('--accent', item.accent);
+        document.documentElement.style.setProperty('--accent-rgb', item.accentRgb);
+
+        setText('[data-edition-label]', item.short);
+        setText('[data-edition-name]', item.name);
+        setText('[data-title]', item.title);
+        setText('[data-lead]', item.lead);
+        setText('[data-theme-label]', item.theme);
+        setText('[data-mood]', item.mood);
+        setText('[data-visual-count]', item.visualCount);
+        setText('[data-visual-keyword]', item.visualKeyword);
+        setText('[data-stat-note]', item.statNote);
+
+        document.title = item.title.replace(/\n/g, ' ') + ' · 屿光 ISLE';
+        var description = document.querySelector('meta[name="description"]');
+        if (description) description.setAttribute('content', item.lead);
+
+        document.querySelectorAll('[data-card]').forEach(function (card, cardIndex) {
+          var cardData = item.cards[cardIndex];
+          if (!cardData) return;
+          card.setAttribute('data-category', cardData.category);
+          card.style.animationDelay = (cardIndex * 70) + 'ms';
+          var tag = card.querySelector('[data-card-tag]');
+          var title = card.querySelector('[data-card-title]');
+          var desc = card.querySelector('[data-card-desc]');
+          if (tag) tag.textContent = cardData.tag;
+          if (title) title.textContent = cardData.title;
+          if (desc) desc.textContent = cardData.desc;
+        });
+
+        document.querySelectorAll('[data-stat]').forEach(function (stat, statIndex) {
+          var statData = item.stats[statIndex];
+          if (!statData) return;
+          var value = stat.querySelector('[data-stat-value]');
+          var label = stat.querySelector('[data-stat-label]');
+          if (value) value.textContent = statData.value;
+          if (label) label.textContent = statData.label;
+        });
+
+        setQuote(index, false);
+        applyFilter();
+        storeIndex(index);
+
+        try {
+          var today = new Intl.DateTimeFormat('zh-CN', {
+            year: 'numeric',
+            month: '2-digit',
+            day: '2-digit'
+          }).format(new Date()).replace(/\//g, '.');
+          setText('[data-date]', today);
+        } catch (e) {}
+
+        if (announce && live) live.textContent = '已切换至' + item.short + '：' + item.theme;
+      }
+
+      document.querySelectorAll('[data-filter]').forEach(function (button) {
+        button.addEventListener('click', function () {
+          activeFilter = button.getAttribute('data-filter');
+          document.querySelectorAll('[data-filter]').forEach(function (other) {
+            var active = other === button;
+            other.classList.toggle('is-active', active);
+            other.setAttribute('aria-pressed', active ? 'true' : 'false');
+          });
+          applyFilter();
+          if (live) live.textContent = '已筛选：' + button.textContent.trim();
+        });
+      });
+
+      var shuffleButton = document.getElementById('shuffleBtn');
+      if (shuffleButton) {
+        shuffleButton.addEventListener('click', function () {
+          applyEdition(randomIndex(editions.length, current), true);
+        });
+      }
+
+      document.querySelectorAll('[data-next-quote]').forEach(function (button) {
+        button.addEventListener('click', function () {
+          quoteCursor = (quoteCursor + 1) % editions.length;
+          setQuote(quoteCursor, true);
+        });
+      });
+
+      applyEdition(randomIndex(editions.length, getStoredIndex()), false);
+    })();
+  </script>
 </body>
 </html>
