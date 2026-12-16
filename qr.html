@@ -14,13 +14,11 @@
       --text: #f5f5f7;
       --text-secondary: #a1a1a6;
       --accent: #2997ff;
-      --radius: 22px;
+      --radius: 18px;
       --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     }
 
     * { box-sizing: border-box; }
-
-    html { scroll-behavior: smooth; }
 
     body, html {
       margin: 0;
@@ -33,15 +31,13 @@
       -moz-osx-font-smoothing: grayscale;
     }
 
-    /* Subtle animated-looking glow behind the content */
     body::before {
       content: "";
       position: fixed;
       inset: 0;
       background:
-        radial-gradient(60% 50% at 15% 0%, rgba(41, 151, 255, 0.18), transparent 70%),
-        radial-gradient(50% 45% at 85% 10%, rgba(191, 90, 242, 0.14), transparent 70%),
-        radial-gradient(60% 50% at 50% 100%, rgba(0, 199, 190, 0.10), transparent 70%);
+        radial-gradient(60% 50% at 15% 0%, rgba(41, 151, 255, 0.15), transparent 70%),
+        radial-gradient(50% 45% at 85% 0%, rgba(191, 90, 242, 0.10), transparent 70%);
       pointer-events: none;
       z-index: 0;
     }
@@ -49,230 +45,166 @@
     .page {
       position: relative;
       z-index: 1;
-      max-width: 1040px;
+      max-width: 880px;
       margin: 0 auto;
-      padding: 0 24px 96px;
+      padding: 28px 24px 40px;
     }
 
-    .topbar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 28px 0;
-      border-bottom: 1px solid var(--border);
-    }
-    .brand-mark {
-      font-size: 14px;
-      font-weight: 600;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: var(--text-secondary);
-    }
-    .topbar .hint {
-      font-size: 13px;
-      color: var(--text-secondary);
-    }
-
-    .hero {
+    .intro {
       text-align: center;
-      padding: 88px 0 64px;
-      animation: fade-up 0.8s ease both;
+      margin-bottom: 24px;
     }
-    .hero .eyebrow {
-      display: inline-block;
-      font-size: 14px;
-      font-weight: 600;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: 18px;
-    }
-    .hero h1 {
+    .intro h1 {
       margin: 0;
-      font-size: clamp(40px, 7vw, 72px);
+      font-size: clamp(26px, 4.5vw, 38px);
       font-weight: 700;
-      letter-spacing: -0.04em;
-      line-height: 1.05;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
       background: linear-gradient(180deg, #fff 30%, #a1a1a6);
       -webkit-background-clip: text;
       background-clip: text;
       color: transparent;
     }
-    .hero p {
-      max-width: 520px;
-      margin: 22px auto 0;
-      font-size: clamp(16px, 2.2vw, 20px);
-      line-height: 1.5;
+    .intro p {
+      margin: 8px 0 0;
+      font-size: 14px;
       color: var(--text-secondary);
     }
 
-    .section {
-      margin-top: 48px;
-      animation: fade-up 0.8s ease both;
-    }
-    .section:nth-of-type(2) { animation-delay: 0.12s; }
+    .section + .section { margin-top: 28px; }
 
     .section-head {
-      display: flex;
-      align-items: baseline;
-      gap: 14px;
-      margin-bottom: 22px;
+      margin-bottom: 12px;
+      padding-left: 4px;
     }
     .section-head h2 {
       margin: 0;
-      font-size: clamp(26px, 4vw, 36px);
-      font-weight: 650;
-      letter-spacing: -0.025em;
-    }
-    .section-head span {
-      font-size: 13px;
-      color: var(--text-secondary);
-      letter-spacing: 0.08em;
+      font-size: 15px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
       text-transform: uppercase;
+      color: var(--accent);
     }
 
     .cards {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 20px;
+      gap: 16px;
     }
 
     .card {
+      display: flex;
+      align-items: center;
+      gap: 18px;
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 32px 28px;
-      text-align: center;
+      padding: 16px 20px;
       backdrop-filter: saturate(180%) blur(20px);
       -webkit-backdrop-filter: saturate(180%) blur(20px);
-      transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1),
-                  background 0.45s ease,
-                  border-color 0.45s ease,
-                  box-shadow 0.45s ease;
+      transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1),
+                  background 0.4s ease,
+                  border-color 0.4s ease,
+                  box-shadow 0.4s ease;
       will-change: transform;
     }
     .card:hover {
-      transform: translateY(-8px);
+      transform: translateY(-4px);
       background: var(--surface-hover);
       border-color: rgba(255, 255, 255, 0.22);
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(41, 151, 255, 0.12) inset;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5);
     }
 
     .qr-well {
-      width: 100%;
-      max-width: 220px;
-      margin: 0 auto 22px;
-      padding: 16px;
+      flex: 0 0 auto;
+      width: 120px;
+      height: 120px;
+      padding: 8px;
       background: #fff;
-      border-radius: 16px;
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+      border-radius: 12px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
     }
     .qr-well img {
       display: block;
       width: 100%;
-      height: auto;
-      border-radius: 6px;
-      transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
+      height: 100%;
+      border-radius: 4px;
     }
-    .card:hover .qr-well img { transform: scale(1.03); }
 
-    .card h3 {
+    .card .info h3 {
       margin: 0;
-      font-size: 18px;
+      font-size: 17px;
       font-weight: 600;
       letter-spacing: -0.01em;
     }
-    .card p {
+    .card .info p {
       margin: 6px 0 0;
       font-size: 13px;
+      line-height: 1.4;
       color: var(--text-secondary);
     }
 
-    .footer {
-      margin-top: 72px;
-      padding-top: 28px;
-      border-top: 1px solid var(--border);
-      text-align: center;
-      font-size: 12px;
-      color: #6e6e73;
-    }
-
-    @keyframes fade-up {
-      from { opacity: 0; transform: translateY(24px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before { animation: none !important; transition: none !important; }
-    }
-
-    @media (max-width: 640px) {
-      .hero { padding: 64px 0 40px; }
-      .cards { grid-template-columns: 1fr; }
-      .section-head { flex-direction: column; gap: 4px; }
+    @media (max-width: 560px) {
+      .page { padding: 20px 16px 32px; }
+      .cards { grid-template-columns: 1fr; gap: 12px; }
+      .section + .section { margin-top: 20px; }
     }
   </style>
 </head>
 <body>
   <div class="page">
-    <header class="topbar">
-      <span class="brand-mark">Scan · Connect</span>
-      <span class="hint">QR Codes</span>
-    </header>
-
-    <section class="hero">
-      <span class="eyebrow">Get in touch</span>
-      <h1>Just point. And connect.</h1>
-      <p>Scan a code below to reach us instantly on WeChat or Alipay.</p>
-    </section>
+    <div class="intro">
+      <h1>Scan to Connect</h1>
+      <p>Scan with your phone camera to reach us instantly.</p>
+    </div>
 
     <section class="section">
-      <div class="section-head">
-        <h2>Goodspeed</h2>
-        <span>01 / 02</span>
-      </div>
+      <div class="section-head"><h2>Goodspeed</h2></div>
       <div class="cards">
         <article class="card">
           <div class="qr-well">
             <img src="static/img/qr/business.goodspeed.png" alt="WeChat QR code for Goodspeed" />
           </div>
-          <h3>WeChat</h3>
-          <p>Scan to add on WeChat</p>
+          <div class="info">
+            <h3>WeChat</h3>
+            <p>Add us on WeChat</p>
+          </div>
         </article>
         <article class="card">
           <div class="qr-well">
             <img src="static/img/qr/alipay.goodspeed.png" alt="Alipay QR code for Goodspeed" />
           </div>
-          <h3>Alipay</h3>
-          <p>Scan to pay or add</p>
+          <div class="info">
+            <h3>Alipay</h3>
+            <p>Pay or add on Alipay</p>
+          </div>
         </article>
       </div>
     </section>
 
     <section class="section">
-      <div class="section-head">
-        <h2>Tomato</h2>
-        <span>02 / 02</span>
-      </div>
+      <div class="section-head"><h2>Tomato</h2></div>
       <div class="cards">
         <article class="card">
           <div class="qr-well">
             <img src="static/img/qr/business.tomata.png" alt="WeChat QR code for Tomato" />
           </div>
-          <h3>WeChat</h3>
-          <p>Scan to add on WeChat</p>
+          <div class="info">
+            <h3>WeChat</h3>
+            <p>Add us on WeChat</p>
+          </div>
         </article>
         <article class="card">
           <div class="qr-well">
             <img src="static/img/qr/alipay.tomato.png" alt="Alipay QR code for Tomato" />
           </div>
-          <h3>Alipay</h3>
-          <p>Scan to pay or add</p>
+          <div class="info">
+            <h3>Alipay</h3>
+            <p>Pay or add on Alipay</p>
+          </div>
         </article>
       </div>
     </section>
-
-    <footer class="footer">Scan with your phone camera or any QR reader.</footer>
   </div>
 </body>
 </html>
