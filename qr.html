@@ -45,7 +45,7 @@
     .page {
       position: relative;
       z-index: 1;
-      max-width: 720px;
+      max-width: 760px;
       margin: 0 auto;
       padding: 24px 24px 32px;
     }
@@ -80,11 +80,10 @@
     .card {
       display: flex;
       flex-direction: column;
-      align-items: center;
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 16px;
+      padding: 14px;
       backdrop-filter: saturate(180%) blur(20px);
       -webkit-backdrop-filter: saturate(180%) blur(20px);
       transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1),
@@ -100,20 +99,16 @@
       box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5);
     }
 
-    .qr-well {
+    .poster {
       width: 100%;
-      max-width: 240px;
-      aspect-ratio: 1 / 1;
-      padding: 8px;
+      border-radius: 10px;
+      overflow: hidden;
       background: #fff;
-      border-radius: 12px;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
     }
-    .qr-well img {
+    .poster img {
       display: block;
       width: 100%;
-      height: 100%;
-      border-radius: 4px;
+      height: auto;
     }
 
     .card .info {
@@ -135,7 +130,6 @@
     @media (max-width: 560px) {
       .page { padding: 18px 16px 24px; }
       .cards { grid-template-columns: 1fr; gap: 14px; }
-      .qr-well { max-width: 260px; }
     }
   </style>
 </head>
@@ -148,8 +142,8 @@
 
     <div class="cards">
       <article class="card">
-        <div class="qr-well">
-          <img src="static/img/qr/wechat.goodspeed.qr.png" alt="WeChat QR code for Goodspeed" />
+        <div class="poster">
+          <img src="static/img/qr/business.goodspeed.png" alt="Goodspeed WeChat poster" />
         </div>
         <div class="info">
           <h3>Goodspeed · WeChat</h3>
@@ -157,8 +151,8 @@
         </div>
       </article>
       <article class="card">
-        <div class="qr-well">
-          <img src="static/img/qr/alipay.goodspeed.qr.png" alt="Alipay QR code for Goodspeed" />
+        <div class="poster">
+          <img src="static/img/qr/alipay.goodspeed.png" alt="Goodspeed Alipay poster" />
         </div>
         <div class="info">
           <h3>Goodspeed · Alipay</h3>
@@ -166,8 +160,8 @@
         </div>
       </article>
       <article class="card">
-        <div class="qr-well">
-          <img src="static/img/qr/wechat.tomato.qr.png" alt="WeChat QR code for Tomato" />
+        <div class="poster">
+          <img src="static/img/qr/business.tomata.png" alt="Tomato WeChat poster" />
         </div>
         <div class="info">
           <h3>Tomato · WeChat</h3>
@@ -175,8 +169,8 @@
         </div>
       </article>
       <article class="card">
-        <div class="qr-well">
-          <img src="static/img/qr/alipay.tomato.qr.png" alt="Alipay QR code for Tomato" />
+        <div class="poster">
+          <img src="static/img/qr/alipay.tomato.png" alt="Tomato Alipay poster" />
         </div>
         <div class="info">
           <h3>Tomato · Alipay</h3>
