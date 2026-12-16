@@ -1,111 +1,278 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Instagram-style Photo Wall</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scan to Connect</title>
   <link href="static/img/qr/favicon.ico" rel="icon" />
   <style>
-    /* 页面基本样式 */
+    :root {
+      --bg: #050507;
+      --surface: rgba(255, 255, 255, 0.06);
+      --surface-hover: rgba(255, 255, 255, 0.1);
+      --border: rgba(255, 255, 255, 0.12);
+      --text: #f5f5f7;
+      --text-secondary: #a1a1a6;
+      --accent: #2997ff;
+      --radius: 22px;
+      --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
     body, html {
       margin: 0;
       padding: 0;
-      height: 100%;
-      font-family: 'Arial', sans-serif;
-      background-color: #121212; /* 黑色背景 */
-      color: #fff; /* 白色字体 */
+      min-height: 100%;
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
     }
 
-    .photo-wall {
-      display: grid;
-      grid-template-rows: repeat(2, 1fr); /* 分成两行 */
-      grid-gap: 20px; /* 增加间距，避免图片过于拥挤 */
-      width: 100%;
-      height: 100vh;
-      padding: 20px; /* 给整个容器添加内边距 */
-      box-sizing: border-box;
+    /* Subtle animated-looking glow behind the content */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background:
+        radial-gradient(60% 50% at 15% 0%, rgba(41, 151, 255, 0.18), transparent 70%),
+        radial-gradient(50% 45% at 85% 10%, rgba(191, 90, 242, 0.14), transparent 70%),
+        radial-gradient(60% 50% at 50% 100%, rgba(0, 199, 190, 0.10), transparent 70%);
+      pointer-events: none;
+      z-index: 0;
     }
 
-    /* goodspeed 图片 */
-    .goodspeed, .tomato {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr); /* 每行三张图片 */
-      grid-gap: 20px;
+    .page {
+      position: relative;
+      z-index: 1;
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 24px 96px;
     }
 
-    .photo-wall img {
-      width: 100%; /* 图片宽度始终占满容器 */
-      height: auto; /* 高度自动，保持图片比例 */
-      object-fit: contain; /* 保持图片完整显示，避免变形 */
-      max-width: 300px; /* 设置图片的最大宽度 */
-      max-height: 300px; /* 设置图片的最大高度 */
-      border-radius: 15px; /* 添加圆角效果 */
-      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5); /* 深色阴影，增强层次感 */
-      transition: transform 0.3s ease, box-shadow 0.3s ease; /* 添加过渡动画 */
-      margin: 0 auto; /* 图片居中对齐 */
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 28px 0;
+      border-bottom: 1px solid var(--border);
     }
-
-    /* 添加文字提醒 */
-    .photo-wall .photo {
-      text-align: center; /* 图片和文字居中对齐 */
-    }
-
-    .photo-wall .photo p {
+    .brand-mark {
       font-size: 14px;
-      color: #fff;
-      margin-top: 10px;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+    }
+    .topbar .hint {
+      font-size: 13px;
+      color: var(--text-secondary);
     }
 
-    /* 鼠标悬停效果 */
-    .photo-wall img:hover {
-      transform: scale(1.05); /* 悬停时稍微放大 */
-      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.7); /* 增强阴影效果 */
+    .hero {
+      text-align: center;
+      padding: 88px 0 64px;
+      animation: fade-up 0.8s ease both;
+    }
+    .hero .eyebrow {
+      display: inline-block;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 18px;
+    }
+    .hero h1 {
+      margin: 0;
+      font-size: clamp(40px, 7vw, 72px);
+      font-weight: 700;
+      letter-spacing: -0.04em;
+      line-height: 1.05;
+      background: linear-gradient(180deg, #fff 30%, #a1a1a6);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .hero p {
+      max-width: 520px;
+      margin: 22px auto 0;
+      font-size: clamp(16px, 2.2vw, 20px);
+      line-height: 1.5;
+      color: var(--text-secondary);
     }
 
-    /* 响应式布局，优化小屏幕设备 */
-    @media (max-width: 768px) {
-      .photo-wall {
-        grid-template-columns: 1fr; /* 小屏幕时只显示一列 */
-      }
-      .goodspeed, .tomato {
-        grid-template-columns: 1fr; /* 小屏幕时每行一张图片 */
-      }
+    .section {
+      margin-top: 48px;
+      animation: fade-up 0.8s ease both;
+    }
+    .section:nth-of-type(2) { animation-delay: 0.12s; }
+
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+    .section-head h2 {
+      margin: 0;
+      font-size: clamp(26px, 4vw, 36px);
+      font-weight: 650;
+      letter-spacing: -0.025em;
+    }
+    .section-head span {
+      font-size: 13px;
+      color: var(--text-secondary);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px 28px;
+      text-align: center;
+      backdrop-filter: saturate(180%) blur(20px);
+      -webkit-backdrop-filter: saturate(180%) blur(20px);
+      transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1),
+                  background 0.45s ease,
+                  border-color 0.45s ease,
+                  box-shadow 0.45s ease;
+      will-change: transform;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+      background: var(--surface-hover);
+      border-color: rgba(255, 255, 255, 0.22);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(41, 151, 255, 0.12) inset;
+    }
+
+    .qr-well {
+      width: 100%;
+      max-width: 220px;
+      margin: 0 auto 22px;
+      padding: 16px;
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    }
+    .qr-well img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 6px;
+      transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
+    }
+    .card:hover .qr-well img { transform: scale(1.03); }
+
+    .card h3 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+    .card p {
+      margin: 6px 0 0;
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+
+    .footer {
+      margin-top: 72px;
+      padding-top: 28px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      font-size: 12px;
+      color: #6e6e73;
+    }
+
+    @keyframes fade-up {
+      from { opacity: 0; transform: translateY(24px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before { animation: none !important; transition: none !important; }
+    }
+
+    @media (max-width: 640px) {
+      .hero { padding: 64px 0 40px; }
+      .cards { grid-template-columns: 1fr; }
+      .section-head { flex-direction: column; gap: 4px; }
     }
   </style>
 </head>
 <body>
-  <div class="photo-wall">
-    <!-- goodspeed 图片 -->
-    <div class="goodspeed">
-      <div class="photo">
-        <img src="static/img/qr/business.goodspeed.png" alt="Wechat for Goodspeed">
-        <p>Wechat for Goodspeed</p>
-      </div>
-      <div class="photo">
-        <img src="static/img/qr/touch.goodspeed.jpg" alt="Meituan for Goodspeed">
-        <p>Meituan for Goodspeed</p>
-      </div>
-      <div class="photo">
-        <img src="static/img/qr/alipay.goodspeed.png" alt="Alipay for Goodspeed">
-        <p>Alipay for Goodspeed</p>
-      </div>
-    </div>
+  <div class="page">
+    <header class="topbar">
+      <span class="brand-mark">Scan · Connect</span>
+      <span class="hint">QR Codes</span>
+    </header>
 
-    <!-- tomato 图片 -->
-    <div class="tomato">
-      <div class="photo">
-        <img src="static/img/qr/business.tomata.png" alt="Wechat for Tomato">
-        <p>Wechat for Tomato</p>
+    <section class="hero">
+      <span class="eyebrow">Get in touch</span>
+      <h1>Just point. And connect.</h1>
+      <p>Scan a code below to reach us instantly on WeChat or Alipay.</p>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>Goodspeed</h2>
+        <span>01 / 02</span>
       </div>
-      <div class="photo">
-        <img src="static/img/qr/touch.tomato.png" alt="Meituan for Tomato">
-        <p>Meituan for Tomato</p>
+      <div class="cards">
+        <article class="card">
+          <div class="qr-well">
+            <img src="static/img/qr/business.goodspeed.png" alt="WeChat QR code for Goodspeed" />
+          </div>
+          <h3>WeChat</h3>
+          <p>Scan to add on WeChat</p>
+        </article>
+        <article class="card">
+          <div class="qr-well">
+            <img src="static/img/qr/alipay.goodspeed.png" alt="Alipay QR code for Goodspeed" />
+          </div>
+          <h3>Alipay</h3>
+          <p>Scan to pay or add</p>
+        </article>
       </div>
-      <div class="photo">
-        <img src="static/img/qr/alipay.tomato.png" alt="Alipay for Tomato">
-        <p>Alipay for Tomato</p>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>Tomato</h2>
+        <span>02 / 02</span>
       </div>
-    </div>
+      <div class="cards">
+        <article class="card">
+          <div class="qr-well">
+            <img src="static/img/qr/business.tomata.png" alt="WeChat QR code for Tomato" />
+          </div>
+          <h3>WeChat</h3>
+          <p>Scan to add on WeChat</p>
+        </article>
+        <article class="card">
+          <div class="qr-well">
+            <img src="static/img/qr/alipay.tomato.png" alt="Alipay QR code for Tomato" />
+          </div>
+          <h3>Alipay</h3>
+          <p>Scan to pay or add</p>
+        </article>
+      </div>
+    </section>
+
+    <footer class="footer">Scan with your phone camera or any QR reader.</footer>
   </div>
 </body>
 </html>
