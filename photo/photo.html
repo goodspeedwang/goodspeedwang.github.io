@@ -794,6 +794,40 @@
             sidebar.classList.toggle('collapsed');
             main.classList.toggle('expanded');
             expandBtn.classList.toggle('visible', sidebar.classList.contains('collapsed'));
+            fitCurrentImage();
+        }
+
+        // Safari 在 flex 容器中按 intrinsic size + max-width/max-height 计算图片尺寸不可靠，
+        // 加载完成后用 naturalWidth/naturalHeight 显式算出显示尺寸，避免图片被缩得过小。
+        function fitImageToSize(imageEl, maxWidth, maxHeight) {
+            if (!imageEl || !imageEl.naturalWidth || !imageEl.naturalHeight) return;
+            const scale = Math.min(maxWidth / imageEl.naturalWidth, maxHeight / imageEl.naturalHeight, 1);
+            imageEl.style.width = Math.floor(imageEl.naturalWidth * scale) + 'px';
+            imageEl.style.height = Math.floor(imageEl.naturalHeight * scale) + 'px';
+        }
+
+        function fitCurrentImage() {
+            const imageEl = document.getElementById('currentImage');
+            if (!imageEl || !imageEl.complete || !imageEl.naturalWidth) return;
+            const collapsed = document.getElementById('sidebar').classList.contains('collapsed');
+            fitImageToSize(
+                imageEl,
+                Math.max(1, window.innerWidth - (collapsed ? 80 : 360)),
+                Math.max(1, window.innerHeight)
+            );
+        }
+
+        function fitFullscreenImage() {
+            const imageEl = document.getElementById('fullscreenImage');
+            if (!imageEl || !imageEl.complete || !imageEl.naturalWidth) return;
+            fitImageToSize(imageEl, Math.max(1, window.innerWidth), Math.max(1, window.innerHeight));
+        }
+
+        function setupFullscreenImage() {
+            const imageEl = document.getElementById('fullscreenImage');
+            if (!imageEl) return;
+            imageEl.onload = fitFullscreenImage;
+            if (imageEl.complete && imageEl.naturalWidth) fitFullscreenImage();
         }
 
         function toggleActionPanel() {
@@ -1727,7 +1761,9 @@
                 imageEl.onload = () => {
                     imageEl.classList.remove('loading');
                     failedCount = 0;
+                    fitCurrentImage();
                 };
+                if (imageEl.complete && imageEl.naturalWidth) fitCurrentImage();
 
                 imageEl.onerror = () => {
                     imageEl.classList.remove('loading');
@@ -1922,6 +1958,7 @@
                 `;
             } else {
                 overlay.innerHTML = `<img id="fullscreenImage" src="${imgUrl}" alt="" style="max-width: 100vw; max-height: 100vh; object-fit: contain;">`;
+                setupFullscreenImage();
             }
 
             overlay.classList.add('visible');
@@ -1970,6 +2007,7 @@
                 `;
             } else {
                 overlay.innerHTML = `<img id="fullscreenImage" src="${img.url}" alt="" style="max-width: 100vw; max-height: 100vh; object-fit: contain;">`;
+                setupFullscreenImage();
 
                 // 检查是否有严格匹配的 mp4，后台预加载后替换
                 const fullGroup = getImageGroup(img);
@@ -2031,6 +2069,11 @@
         document.addEventListener('webkitfullscreenchange', onFullscreenChange);
         document.addEventListener('mozfullscreenchange', onFullscreenChange);
         document.addEventListener('MSFullscreenChange', onFullscreenChange);
+
+        window.addEventListener('resize', () => {
+            fitCurrentImage();
+            if (isFullscreen) fitFullscreenImage();
+        });
 
         document.addEventListener('keydown', function(e) {
             if (e.key === 'Escape' && isFullscreen) {
