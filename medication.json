@@ -30,7 +30,7 @@
     "drug_name": "伏立康唑片","generic_name": "伏立康唑",
     "specification": "200mg/片","dosage": {"per_time": "1片","times": ["07:30","19:30"]},
     "tags": ["必须准时吃"],"notes": "医生要求每天 7:30和 19:30准时服用，餐前1小时或餐后1小时空腹服（早餐6:00后约1.5小时，符合餐后1小时空腹要求）。",
-    "purchase": {"price": 187.6,"quantity": 32,"specification": "200mg","date": "2026-12-11","from": "美团","hospital": "1.822/200mg"}
+    "purchase": {"price": 507.88,"quantity": 80,"specification": "200mg","date": "2026-12-28","from": "京东","hospital": "1.822/200mg"}
   },{
     "enable": true,
     "drug_name": "水飞蓟宾葡甲胺片","generic_name": "水飞蓟宾",
