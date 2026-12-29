@@ -13,6 +13,7 @@ BUILD_SCRIPT = "build.py"                                 # 根据 BASE_FILE 分
 REMOTE_URLS = [
     "https://raw.githubusercontent.com/qwerttvv/Beijing-IPTV/refs/heads/master/IPTV-Unicom.m3u",
     "https://raw.githubusercontent.com/islercn/BeiJing-Unicom-IPTV-List/refs/heads/master/iptv.m3u",
+    "https://raw.githubusercontent.com/wuwentao/bj-unicom-iptv/refs/heads/main/bj-unicom-iptv.m3u",
 ]  # 远程节目单（多个来源取并集，重复地址以先出现的为准）
 CACHE_FILE = "cache/remote.m3u.json"                      # 远程节目单缓存（cache/ 已加入 .gitignore）
 CACHE_DAYS = 7                                            # 缓存有效期（天），期内不重复下载和检测
