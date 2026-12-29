@@ -145,21 +145,21 @@ rtp://239.3.1.114:3004
 rtp://239.3.1.144:3005
 #EXTINF:-1 channel-number="412" tvg-id="412" tvg-name="四川卫视4K超高清" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/SiChuan.png" group-title="卫视超高清" zz-definition="UHD",四川卫视4K超高清
 rtp://239.3.1.131:3001
-#EXTINF:-1 tvg-name="陕西卫视",陕西卫视[高清]
+#EXTINF:-1 tvg-name="陕西卫视" group-title="卫视",陕西卫视[高清]
 rtp://239.3.1.203:8220
-#EXTINF:-1 tvg-name="内蒙古卫视",内蒙古卫视[高清]
+#EXTINF:-1 tvg-name="内蒙古卫视" group-title="卫视",内蒙古卫视[高清]
 rtp://239.3.1.204:8224
-#EXTINF:-1 tvg-name="旅游卫视",海南卫视[高清]
+#EXTINF:-1 tvg-name="旅游卫视" group-title="卫视",海南卫视[高清]
 rtp://239.3.1.205:8228
-#EXTINF:-1 tvg-chno="415",贵州卫视4K超高清
+#EXTINF:-1 tvg-chno="415" group-title="卫视超高清",贵州卫视4K超高清
 rtp://239.3.1.170:3007
-#EXTINF:-1 tvg-chno="414",辽宁卫视4K超高清
+#EXTINF:-1 tvg-chno="414" group-title="卫视超高清",辽宁卫视4K超高清
 rtp://239.3.1.171:3008
-#EXTINF:-1 tvg-chno="417",江西卫视4K超高清
+#EXTINF:-1 tvg-chno="417" group-title="卫视超高清",江西卫视4K超高清
 rtp://239.3.1.176:3010
-#EXTINF:-1 tvg-chno="416",重庆卫视4K超高清
+#EXTINF:-1 tvg-chno="416" group-title="卫视超高清",重庆卫视4K超高清
 rtp://239.3.1.177:3009
-#EXTINF:-1 tvg-chno="413",天津卫视4K超高清
+#EXTINF:-1 tvg-chno="413" group-title="卫视超高清",天津卫视4K超高清
 rtp://239.3.1.178:3011
 
 #EXTINF:-1 channel-number="19" tvg-id="19" tvg-name="聚鲨环球精选" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/GouWu_JuShaHuanQiuJingXuan.png" group-title="购物" zz-definition="HD" catchup="default" catchup-source="rtsp://61.135.88.136/TVOD/88888892/224/3221226114/10000100000000060000000000930190_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",聚鲨环球精选
@@ -282,16 +282,16 @@ rtp://239.3.1.59:8001
 #EXTINF:-1 channel-number="307" tvg-id="307" tvg-name="平谷电视台" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/QuXian_PingGu.png" group-title="区县" zz-definition="HD",平谷电视台
 rtp://239.3.1.23:8001
 
-#EXTINF:-1 tvg-chno="515", VBR测试-1
+#EXTINF:-1 tvg-chno="515" group-title="测试", VBR测试-1
 rtp://239.3.1.139:8001
-#EXTINF:-1 tvg-chno="502", VBR测试-2
+#EXTINF:-1 tvg-chno="502" group-title="测试", VBR测试-2
 rtp://239.3.1.140:8001
 
-#EXTINF:-1 tvg-name="CHC动作电影",CHC动作电影[高清]
+#EXTINF:-1 tvg-name="CHC动作电影" group-title="其他",CHC动作电影[高清]
 rtp://239.3.1.106:8001
-#EXTINF:-1 tvg-name="求索记录",求索记录4K[超清HDR]
+#EXTINF:-1 tvg-name="求索记录" group-title="其他",求索记录4K[超清HDR]
 rtp://239.3.1.107:8001
-#EXTINF:-1 tvg-name="该频道节目单尚无",中国天气[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" group-title="其他",中国天气[高清]
 rtp://239.3.1.108:8001
-#EXTINF:-1 tvg-name="环球旅游",环球旅游[高清]
+#EXTINF:-1 tvg-name="环球旅游" group-title="其他",环球旅游[高清]
 rtp://239.3.1.109:8001

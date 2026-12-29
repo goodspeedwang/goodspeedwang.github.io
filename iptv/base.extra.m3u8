@@ -56,5 +56,5 @@ rtp://239.3.1.41:8140
 rtp://239.3.1.43:8176
 #EXTINF:-1 channel-number="158" tvg-id="158" tvg-name="海南卫视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/HaiNan.png" group-title="卫视标清" zz-definition="SD" catchup="default" catchup-source="rtsp://61.135.88.136/TVOD/88888892/224/3221225842/10000100000000060000000000025071_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",海南卫视
 rtp://239.3.1.45:8304
-#EXTINF:-1 tvg-chno="54",四川卫视高清
+#EXTINF:-1 tvg-chno="54" group-title="卫视",四川卫视高清
 rtp://239.3.1.202:8168
