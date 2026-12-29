@@ -21,6 +21,10 @@ PROXIES = {
     "me.m3u8": "http://192.168.10.30:5140/",       # 自己
     "parents.m3u8": "http://192.168.1.101:5140/",  # 父母
 }
+GH_PROXIES = {
+    "me.m3u8": "https://gh-proxy.org/",            # GitHub 镜像（EPG / 台标）
+    "parents.m3u8": "https://gh-proxy.org/",
+}
 ```
 
 运行：
