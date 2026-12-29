@@ -5,23 +5,23 @@ rtp://239.3.1.184:8001
 
 #EXTINF:-1 channel-number="21" tvg-id="21" tvg-name="BRTV北京卫视高清" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/BeiJing.png" group-title="北京" zz-definition="HD" catchup="default" catchup-source="rtsp://61.135.88.136/TVOD/88888892/224/3221225870/10000100000000060000000000025099_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",BRTV北京卫视高清
 rtp://239.3.1.241:8000
-#EXTINF:-1 channel-number="81" tvg-id="81" tvg-name="北京卫视4K超高清 SDR" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/BeiJing.png" group-title="北京超高清" zz-definition="UHD" zz-raw-name="BRTV北京卫视超高清SDR",北京卫视4K超高清 SDR
+#EXTINF:-1 channel-number="81" tvg-id="81" tvg-name="北京卫视4K超高清 SDR" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/BeiJing.png" group-title="北京" zz-definition="UHD" zz-raw-name="BRTV北京卫视超高清SDR",北京卫视4K超高清 SDR
 rtp://239.3.1.22:8001
-#EXTINF:-1 channel-number="121" tvg-id="121" tvg-name="BRTV北京卫视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/BeiJing.png" group-title="北京标清" zz-definition="SD",BRTV北京卫视
+#EXTINF:-1 channel-number="121" tvg-id="121" tvg-name="BRTV北京卫视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/BeiJing.png" group-title="北京" zz-definition="SD",BRTV北京卫视
 rtp://239.3.1.225:8000
-#EXTINF:-1 channel-number="122" tvg-id="122" tvg-name="BRTV文艺" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/BRTV/BRTV_WenYi.png" group-title="北京标清" zz-definition="SD",BRTV文艺
+#EXTINF:-1 channel-number="122" tvg-id="122" tvg-name="BRTV文艺" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/BRTV/BRTV_WenYi.png" group-title="北京" zz-definition="SD",BRTV文艺
 rtp://239.3.1.226:8000
-#EXTINF:-1 channel-number="123" tvg-id="123" tvg-name="BRTV纪实科教" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/BRTV/BRTV_JiShiKeJiao.png" group-title="北京标清" zz-definition="SD",BRTV纪实科教
+#EXTINF:-1 channel-number="123" tvg-id="123" tvg-name="BRTV纪实科教" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/BRTV/BRTV_JiShiKeJiao.png" group-title="北京" zz-definition="SD",BRTV纪实科教
 rtp://239.3.1.227:8000
-#EXTINF:-1 channel-number="124" tvg-id="124" tvg-name="BRTV影视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/BRTV/BRTV_YingShi.png" group-title="北京标清" zz-definition="SD",BRTV影视
+#EXTINF:-1 channel-number="124" tvg-id="124" tvg-name="BRTV影视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/BRTV/BRTV_YingShi.png" group-title="北京" zz-definition="SD",BRTV影视
 rtp://239.3.1.228:8000
-#EXTINF:-1 channel-number="125" tvg-id="125" tvg-name="BRTV财经" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/BRTV/BRTV_CaiJing.png" group-title="北京标清" zz-definition="SD",BRTV财经
+#EXTINF:-1 channel-number="125" tvg-id="125" tvg-name="BRTV财经" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/BRTV/BRTV_CaiJing.png" group-title="北京" zz-definition="SD",BRTV财经
 rtp://239.3.1.229:8000
-#EXTINF:-1 channel-number="127" tvg-id="127" tvg-name="BRTV生活" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/BRTV/BRTV_ShengHuo.png" group-title="北京标清" zz-definition="SD",BRTV生活
+#EXTINF:-1 channel-number="127" tvg-id="127" tvg-name="BRTV生活" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/BRTV/BRTV_ShengHuo.png" group-title="北京" zz-definition="SD",BRTV生活
 rtp://239.3.1.231:8000
-#EXTINF:-1 channel-number="128" tvg-id="128" tvg-name="BRTV卡酷少儿" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/BRTV/BRTV_KakuShaoEr.png" group-title="北京标清" zz-definition="SD",BRTV卡酷少儿
+#EXTINF:-1 channel-number="128" tvg-id="128" tvg-name="BRTV卡酷少儿" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/BRTV/BRTV_KakuShaoEr.png" group-title="北京" zz-definition="SD",BRTV卡酷少儿
 rtp://239.3.1.234:8000
-#EXTINF:-1 channel-number="129" tvg-id="129" tvg-name="BRTV新闻" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/BRTV/BRTV_XinWen.png" group-title="北京标清" zz-definition="SD",BRTV新闻
+#EXTINF:-1 channel-number="129" tvg-id="129" tvg-name="BRTV新闻" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/BRTV/BRTV_XinWen.png" group-title="北京" zz-definition="SD",BRTV新闻
 rtp://239.3.1.233:8000
 
 #EXTINF:-1 channel-number="41" tvg-id="41" tvg-name="湖南卫视高清" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/HuNan.png" group-title="卫视" zz-definition="HD" catchup="default" catchup-source="rtsp://61.135.88.136/TVOD/88888892/224/3221225871/10000100000000060000000000025095_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",湖南卫视高清
@@ -48,13 +48,13 @@ rtp://239.3.1.123:8164
 rtp://239.3.1.142:8048
 #EXTINF:-1 channel-number="74" tvg-id="74" tvg-name="深圳卫视高清" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/ShenZhen.png" group-title="卫视" zz-definition="HD" catchup="default" catchup-source="rtsp://61.135.88.136/TVOD/88888892/224/3221225869/10000100000000060000000000025093_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",深圳卫视高清
 rtp://239.3.1.134:8020
-#EXTINF:-1 channel-number="142" tvg-id="142" tvg-name="四川卫视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/SiChuan.png" group-title="卫视标清" zz-definition="SD" catchup="default" catchup-source="rtsp://61.135.88.136/TVOD/88888892/224/3221225831/10000100000000060000000000025055_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",四川卫视
+#EXTINF:-1 channel-number="142" tvg-id="142" tvg-name="四川卫视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/SiChuan.png" group-title="卫视" zz-definition="SD" catchup="default" catchup-source="rtsp://61.135.88.136/TVOD/88888892/224/3221225831/10000100000000060000000000025055_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",四川卫视
 rtp://239.3.1.29:8288
-#EXTINF:-1 channel-number="154" tvg-id="154" tvg-name="陕西卫视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/ShaanXi.png" group-title="卫视标清" zz-definition="SD" catchup="default" catchup-source="rtsp://61.135.88.136/TVOD/88888892/224/3221225836/10000100000000060000000000025065_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",陕西卫视
+#EXTINF:-1 channel-number="154" tvg-id="154" tvg-name="陕西卫视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/ShaanXi.png" group-title="卫视" zz-definition="SD" catchup="default" catchup-source="rtsp://61.135.88.136/TVOD/88888892/224/3221225836/10000100000000060000000000025065_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",陕西卫视
 rtp://239.3.1.41:8140
-#EXTINF:-1 channel-number="156" tvg-id="156" tvg-name="内蒙古卫视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/NeiMengGu.png" group-title="卫视标清" zz-definition="SD" catchup="default" catchup-source="rtsp://61.135.88.136/TVOD/88888892/224/3221225845/10000100000000060000000000025068_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",内蒙古卫视
+#EXTINF:-1 channel-number="156" tvg-id="156" tvg-name="内蒙古卫视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/NeiMengGu.png" group-title="卫视" zz-definition="SD" catchup="default" catchup-source="rtsp://61.135.88.136/TVOD/88888892/224/3221225845/10000100000000060000000000025068_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",内蒙古卫视
 rtp://239.3.1.43:8176
-#EXTINF:-1 channel-number="158" tvg-id="158" tvg-name="海南卫视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/HaiNan.png" group-title="卫视标清" zz-definition="SD" catchup="default" catchup-source="rtsp://61.135.88.136/TVOD/88888892/224/3221225842/10000100000000060000000000025071_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",海南卫视
+#EXTINF:-1 channel-number="158" tvg-id="158" tvg-name="海南卫视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/HaiNan.png" group-title="卫视" zz-definition="SD" catchup="default" catchup-source="rtsp://61.135.88.136/TVOD/88888892/224/3221225842/10000100000000060000000000025071_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",海南卫视
 rtp://239.3.1.45:8304
 #EXTINF:-1 tvg-chno="54" group-title="卫视",四川卫视高清
 rtp://239.3.1.202:8168
