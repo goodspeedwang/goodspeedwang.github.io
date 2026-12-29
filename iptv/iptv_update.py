@@ -7,7 +7,10 @@ import urllib.request
 # 配置（可直接修改）
 BASE_FILE = "base.m3u8"                                   # 本地基准频道列表
 BUILD_SCRIPT = "build.py"                                 # 根据 BASE_FILE 分发到各代理播放列表的脚本
-REMOTE_URL = "https://raw.githubusercontent.com/qwerttvv/Beijing-IPTV/refs/heads/master/IPTV-Unicom.m3u"  # 远程节目单
+REMOTE_URLS = [
+    "https://raw.githubusercontent.com/qwerttvv/Beijing-IPTV/refs/heads/master/IPTV-Unicom.m3u",
+    "https://raw.githubusercontent.com/islercn/BeiJing-Unicom-IPTV-List/refs/heads/master/iptv.m3u",
+]  # 远程节目单（多个来源取并集，重复地址以先出现的为准）
 OUT_HTML = "temp.html"                                    # 输出文件
 BASE_URL = "http://192.168.10.30:5140/rtp/"               # rtp 地址前缀（用于生成可点击链接）
 CHECK_TIMEOUT = 3                                         # 可用性检测超时（秒）
@@ -34,13 +37,13 @@ def build_entries(text):
                 result.setdefault(m.group(1), (extinf, "rtp://" + m.group(1)))
     return result
 
+def parse_name(extinf):
+    m = re.search(r",(.+)$", extinf)
+    return m.group(1).strip() if m else "?"
+
 def build_map(text):
     """Build dict addr -> channel name。"""
-    result = {}
-    for addr, (extinf, _) in build_entries(text).items():
-        m = re.search(r",(.+)$", extinf)
-        result[addr] = m.group(1).strip() if m else "?"
-    return result
+    return {addr: parse_name(extinf) for addr, (extinf, _) in build_entries(text).items()}
 
 def sort_key(addr):
     return [int(p) for p in addr.replace(":", ".").split(".")]
@@ -111,19 +114,23 @@ def check_all(addrs):
         available[addr] = good
         ok += good
         render(len(available))
-    print()
+    print(flush=True)
     return available
 
 def status_html(ok):
     return '<span class="ok" title="可用">✓</span>' if ok else '<span class="bad" title="不可用">✗</span>'
 
-# 1. 下载远程节目单（仅在内存中）
-remote_text = fetch(REMOTE_URL)
+# 1. 下载并合并远程节目单（仅在内存中）
+remote = {}
+remote_entries = {}
+for url in REMOTE_URLS:
+    for addr, entry in build_entries(fetch(url)).items():
+        remote_entries.setdefault(addr, entry)
+        remote.setdefault(addr, parse_name(entry[0]))
 
-# 2. 解析本地与远程
+# 2. 解析本地
 with open(BASE_FILE, encoding="utf-8", errors="ignore") as f:
     local = build_map(f.read())
-remote = build_map(remote_text)
 
 local_set = set(local)
 remote_set = set(remote)
@@ -139,7 +146,6 @@ available = check_all(new_addrs + gone_addrs)
 # 3.6 将检测通过的新频道追加到 base.m3u8（保留远程 #EXTINF，地址统一写成 rtp://）
 to_add = [addr for addr in new_addrs if available[addr]]
 if AUTO_APPEND and to_add:
-    remote_entries = build_entries(remote_text)
     with open(BASE_FILE, "rb") as f:
         f.seek(0, 2)
         size = f.tell()
@@ -191,7 +197,7 @@ html.append("  });")
 html.append("}")
 html.append("</script>")
 html.append(f"<h1>IPTV 新节目单对比：远程 vs {BASE_FILE}</h1>")
-html.append(f"<p>对比基于 rtp 地址（形如 <code>239.3.1.63:8116</code>），列出远程相对本地新出现 / 消失的电台。点击 📋 复制带代理的地址；✓ 表示可用（新出现的可用频道已自动追加到 {BASE_FILE}），✗ 表示不可用。</p>")
+html.append(f"<p>对比基于 rtp 地址（形如 <code>239.3.1.63:8116</code>），合并 {len(REMOTE_URLS)} 个远程来源，列出远程相对本地新出现 / 消失的电台。点击 📋 复制带代理的地址；✓ 表示可用（新出现的可用频道已自动追加到 {BASE_FILE}），✗ 表示不可用。</p>")
 html.append("<div class=\"wrap\">")
 
 html.append("<div class=\"card\">")
