@@ -326,7 +326,7 @@ http://192.168.10.30:5140/rtp/239.3.1.203:8220
 http://192.168.10.30:5140/rtp/239.3.1.204:8224
 #EXTINF:-1 tvg-name="旅游卫视",海南卫视[高清]
 http://192.168.10.30:5140/rtp/239.3.1.205:8228
-#EXTINF:-1 tvg-name="CCTV16",CCTV-16
+#EXTINF:-1 channel-number="16" tvg-id="16" tvg-name="CCTV-16高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CCTV-16.png" group-title="央视" zz-definition="HD" catchup="default" catchup-source="http://192.168.10.30:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226148/10000100000000060000000001234273_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-16
 http://192.168.10.30:5140/rtp/239.3.1.206:8001
 
 #EXTINF:-1 tvg-chno="515", VBR测试-1
