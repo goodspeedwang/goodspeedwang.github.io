@@ -30,14 +30,32 @@ http://192.168.1.101:5140/rtp/239.3.1.124:8128
 http://192.168.1.101:5140/rtp/239.3.1.65:8132
 #EXTINF:-1 channel-number="15" tvg-id="15" tvg-name="CCTV-15高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CCTV-15.png" group-title="央视" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226099/10000100000000060000000000753287_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-15高清
 http://192.168.1.101:5140/rtp/239.3.1.153:8136
+#EXTINF:-1 tvg-name="CCTV16",CCTV-16 奥林匹克[超清HDR]
+http://192.168.1.101:5140/rtp/239.3.1.206:8001
 #EXTINF:-1 channel-number="17" tvg-id="17" tvg-name="CCTV-17高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CCTV-17.png" group-title="央视" zz-definition="HD" zz-raw-name="CCTV17-高清" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226095/10000100000000060000000000705941_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-17高清
 http://192.168.1.101:5140/rtp/239.3.1.151:8144
 #EXTINF:-1 channel-number="18" tvg-id="18" tvg-name="CCTV-5+" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CCTV-5+.png" group-title="央视" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221225819/10000100000000060000000000025043_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-5+
 http://192.168.1.101:5140/rtp/239.3.1.130:8004
-#EXTINF:-1 channel-number="19" tvg-id="19" tvg-name="聚鲨环球精选" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/GouWu_JuShaHuanQiuJingXuan.png" group-title="购物" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226114/10000100000000060000000000930190_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",聚鲨环球精选
-http://192.168.1.101:5140/rtp/239.3.1.179:8001
-#EXTINF:-1 channel-number="20" tvg-id="20" tvg-name="央广购物" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/GouWu_YangGuangGouWu.png" group-title="购物" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226146/10000100000000060000000001189968_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",央广购物
-http://192.168.1.101:5140/rtp/239.3.1.222:8001
+#EXTINF:-1 channel-number="85" tvg-id="85" tvg-name="CCTV4K超高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CCTV-4K.png" group-title="央视超高清" zz-definition="UHD",CCTV4K超高清
+http://192.168.1.101:5140/rtp/239.3.1.245:2000
+#EXTINF:-1 channel-number="341" tvg-id="341" tvg-name="CCTV-4欧洲高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CCTV-4-EUO.png" group-title="央视" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226138/10000100000000060000000001154838_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-4欧洲高清
+http://192.168.1.101:5140/rtp/239.3.1.213:4220
+#EXTINF:-1 channel-number="342" tvg-id="342" tvg-name="CCTV-4美洲高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CCTV-4-AME.png" group-title="央视" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226149/10000100000000060000000001154841_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-4美洲高清
+http://192.168.1.101:5140/rtp/239.3.1.214:4220
+
+#EXTINF:-1 channel-number="343" tvg-id="343" tvg-name="CGTN 英语高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CGTN.png" group-title="CGTN" zz-definition="HD" zz-raw-name="CGTN英语" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226151/10000100000000060000000001154843_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CGTN 英语高清
+http://192.168.1.101:5140/rtp/239.3.1.215:4220
+#EXTINF:-1 channel-number="344" tvg-id="344" tvg-name="CGTN 英文纪录高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CGTN-Doc.png" group-title="CGTN" zz-definition="HD" zz-raw-name="CGTN英文纪录" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226153/10000100000000060000000001154845_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CGTN 英文纪录高清
+http://192.168.1.101:5140/rtp/239.3.1.216:4220
+#EXTINF:-1 channel-number="345" tvg-id="345" tvg-name="CGTN 西班牙语高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CGTN-Espanol.png" group-title="CGTN" zz-definition="HD" zz-raw-name="CGTN西班牙语" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226140/10000100000000060000000001154848_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CGTN 西班牙语高清
+http://192.168.1.101:5140/rtp/239.3.1.217:4220
+#EXTINF:-1 channel-number="346" tvg-id="346" tvg-name="CGTN 法语高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CGTN-Francis.png" group-title="CGTN" zz-definition="HD" zz-raw-name="CGTN法语" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226142/10000100000000060000000001154852_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CGTN 法语高清
+http://192.168.1.101:5140/rtp/239.3.1.218:4220
+#EXTINF:-1 channel-number="347" tvg-id="347" tvg-name="CGTN 阿拉伯语高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CGTN-Arabic.png" group-title="CGTN" zz-definition="HD" zz-raw-name="CGTN阿拉伯语" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226155/10000100000000060000000001154853_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CGTN 阿拉伯语高清
+http://192.168.1.101:5140/rtp/239.3.1.219:4220
+#EXTINF:-1 channel-number="348" tvg-id="348" tvg-name="CGTN 俄语高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CGTN-Russian.png" group-title="CGTN" zz-definition="HD" zz-raw-name="CGTN俄语" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226144/10000100000000060000000001154854_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CGTN 俄语高清
+http://192.168.1.101:5140/rtp/239.3.1.220:4220
+
 #EXTINF:-1 channel-number="22" tvg-id="22" tvg-name="BRTV文艺高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/BRTV/BRTV_WenYi.png" group-title="北京" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221225868/10000100000000060000000000025097_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",BRTV文艺高清
 http://192.168.1.101:5140/rtp/239.3.1.242:8000
 #EXTINF:-1 channel-number="23" tvg-id="23" tvg-name="BRTV纪实科教高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/BRTV/BRTV_JiShiKeJiao.png" group-title="北京" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226143/10000100000000060000000001010594_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",BRTV纪实科教高清
@@ -54,26 +72,13 @@ http://192.168.1.101:5140/rtp/239.3.1.117:8000
 http://192.168.1.101:5140/rtp/239.3.1.189:8000
 #EXTINF:-1 channel-number="29" tvg-id="29" tvg-name="BRTV新闻高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/BRTV/BRTV_XinWen.png" group-title="北京" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226092/10000100000000060000000000804251_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",BRTV新闻高清
 http://192.168.1.101:5140/rtp/239.3.1.159:8000
-#EXTINF:-1 channel-number="32" tvg-id="32" tvg-name="优购物" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/GouWu_YouGouWu.png" group-title="购物" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226152/10000100000000060000000001234685_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",优购物
-http://192.168.1.101:5140/rtp/239.3.1.180:8001
-#EXTINF:-1 channel-number="34" tvg-id="34" tvg-name="萌宠TV" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/BJIPTV_MengChongTV.png" group-title="轮播" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226071/10000100000000060000000000405011_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",萌宠TV
-http://192.168.1.101:5140/rtp/239.3.1.102:8001
-#EXTINF:-1 channel-number="36" tvg-id="36" tvg-name="淘Baby" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/BJIPTV_TaoBABY.png" group-title="轮播" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226053/10000100000000060000000000362332_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",淘Baby
-http://192.168.1.101:5140/rtp/239.3.1.238:8001
-#EXTINF:-1 channel-number="37" tvg-id="37" tvg-name="淘剧场" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/BJIPTV_TaoJuChang.png" group-title="轮播" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226005/10000100000000060000000000285122_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",淘剧场
-http://192.168.1.101:5140/rtp/239.3.1.95:8001
-#EXTINF:-1 channel-number="38" tvg-id="38" tvg-name="淘电影" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/BJIPTV_TaoDianYing.png" group-title="轮播" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221225965/10000100000000060000000000157832_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",淘电影
-http://192.168.1.101:5140/rtp/239.3.1.250:8001
-#EXTINF:-1 channel-number="39" tvg-id="39" tvg-name="淘娱乐" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/BJIPTV_TaoYuLe.png" group-title="轮播" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226073/10000100000000060000000000405013_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",淘娱乐
-http://192.168.1.101:5140/rtp/239.3.1.100:8001
-#EXTINF:-1 channel-number="40" tvg-id="40" tvg-name="4K超清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/BJIPTV_4KChaoQing.png" group-title="轮播" zz-definition="UHD",4K超清
-http://192.168.1.101:5140/rtp/239.3.1.249:8001
-#EXTINF:-1 channel-number="43" tvg-id="43" tvg-name="央广购物精选" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/GouWu_YangGuangGouWu.png" group-title="购物" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226159/10000100000000060000000001189974_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",央广购物精选
-http://192.168.1.101:5140/rtp/239.3.1.223:8001
+#EXTINF:-1 channel-number="131" tvg-id="131" tvg-name="BTV国际频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/BRTV/BRTV_International.png" group-title="北京" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221225804/10000100000000060000000000025033_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",BTV国际频道
+http://192.168.1.101:5140/rtp/239.3.1.235:8000
+#EXTINF:-1 channel-number="421" tvg-id="421" tvg-name="北京卫视4K超高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/BeiJing.png" group-title="北京超高清" zz-definition="UHD" zz-raw-name="BRTV北京卫视超高清HDR",北京卫视4K超高清
+http://192.168.1.101:5140/rtp/239.3.1.118:8001
+
 #EXTINF:-1 channel-number="47" tvg-id="47" tvg-name="湖北卫视高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/HuBei.png" group-title="卫视" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221225956/10000100000000060000000000146903_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",湖北卫视高清
 http://192.168.1.101:5140/rtp/239.3.1.138:8044
-#EXTINF:-1 channel-number="49" tvg-id="49" tvg-name="聚鲨环球" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/GouWu_JuShaHuanQiuJingXuan.png" group-title="购物" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226166/10000100000000060000000001476155_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",聚鲨环球
-http://192.168.1.101:5140/rtp/239.3.1.160:8001
 #EXTINF:-1 channel-number="52" tvg-id="52" tvg-name="安徽卫视高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/AnHui.png" group-title="卫视" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221225999/10000100000000060000000000205203_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",安徽卫视高清
 http://192.168.1.101:5140/rtp/239.3.1.211:8064
 #EXTINF:-1 channel-number="53" tvg-id="53" tvg-name="黑龙江卫视高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/HeiLongJiang.png" group-title="卫视" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221225864/10000100000000060000000000025092_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",黑龙江卫视高清
@@ -90,14 +95,6 @@ http://192.168.1.101:5140/rtp/239.3.1.166:8188
 http://192.168.1.101:5140/rtp/239.3.1.167:8192
 #EXTINF:-1 channel-number="65" tvg-id="65" tvg-name="兵团卫视高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/BingTuan.png" group-title="卫视" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226199/400975082.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",兵团卫视高清
 http://192.168.1.101:5140/rtp/239.3.1.168:8196
-#EXTINF:-1 channel-number="66" tvg-id="66" tvg-name="睛彩竞技" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/CBC_JingCaiJingJi.png" group-title="体验" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226160/10000100000000060000000001464323_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",睛彩竞技
-http://192.168.1.101:5140/rtp/239.3.1.125:8001
-#EXTINF:-1 channel-number="67" tvg-id="67" tvg-name="睛彩篮球" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/CBC_JingCaiLanQiu.png" group-title="体验" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226162/10000100000000060000000001464344_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",睛彩篮球
-http://192.168.1.101:5140/rtp/239.3.1.126:8001
-#EXTINF:-1 channel-number="68" tvg-id="68" tvg-name="睛彩青少" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/CBC_JingCaiQingShao.png" group-title="体验" zz-definition="HD" zz-raw-name="睛彩羽毛球" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226175/10000100000000060000000001464349_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",睛彩青少
-http://192.168.1.101:5140/rtp/239.3.1.127:8001
-#EXTINF:-1 channel-number="69" tvg-id="69" tvg-name="睛彩广场舞" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/CBC_JingCaiGuangChangWu.png" group-title="体验" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226164/10000100000000060000000001464351_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",睛彩广场舞
-http://192.168.1.101:5140/rtp/239.3.1.128:8001
 #EXTINF:-1 channel-number="71" tvg-id="71" tvg-name="宁夏卫视高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/NingXia.png" group-title="卫视" zz-definition="HD",宁夏卫视高清
 http://192.168.1.101:5140/rtp/239.3.1.169:8212
 #EXTINF:-1 channel-number="73" tvg-id="73" tvg-name="河北卫视高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/HeBei.png" group-title="卫视" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226082/10000100000000060000000000736149_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",河北卫视高清
@@ -110,10 +107,6 @@ http://192.168.1.101:5140/rtp/239.3.1.58:8156
 http://192.168.1.101:5140/rtp/239.3.1.240:8172
 #EXTINF:-1 channel-number="79" tvg-id="79" tvg-name="中国交通" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/ZhongGuoJiaoTong.png" group-title="卫视" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226173/10000100000000060000000001341044_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",中国交通
 http://192.168.1.101:5140/rtp/239.3.1.188:8001
-#EXTINF:-1 channel-number="85" tvg-id="85" tvg-name="CCTV4K超高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CCTV-4K.png" group-title="央视超高清" zz-definition="UHD",CCTV4K超高清
-http://192.168.1.101:5140/rtp/239.3.1.245:2000
-#EXTINF:-1 channel-number="131" tvg-id="131" tvg-name="BTV国际频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/BRTV/BRTV_International.png" group-title="北京" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221225804/10000100000000060000000000025033_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",BTV国际频道
-http://192.168.1.101:5140/rtp/239.3.1.235:8000
 #EXTINF:-1 channel-number="139" tvg-id="139" tvg-name="山东教育" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/ShanDongJiaoYu.png" group-title="卫视标清" zz-definition="SD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226063/10000100000000060000000000384747_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",山东教育
 http://192.168.1.101:5140/rtp/239.3.1.52:4120
 #EXTINF:-1 channel-number="152" tvg-id="152" tvg-name="广西卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/GuangXi.png" group-title="卫视标清" zz-definition="SD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221225840/10000100000000060000000000025069_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",广西卫视
@@ -136,6 +129,62 @@ http://192.168.1.101:5140/rtp/239.3.1.147:9268
 http://192.168.1.101:5140/rtp/239.3.1.54:4120
 #EXTINF:-1 channel-number="174" tvg-id="174" tvg-name="CETV4" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/CETV-4.png" group-title="卫视标清" zz-definition="SD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226054/10000100000000060000000000384777_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CETV4
 http://192.168.1.101:5140/rtp/239.3.1.56:4120
+#EXTINF:-1 channel-number="405" tvg-id="405" tvg-name="湖南卫视4K超高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/HuNan.png" group-title="卫视超高清" zz-definition="UHD",湖南卫视4K超高清
+http://192.168.1.101:5140/rtp/239.3.1.112:3002
+#EXTINF:-1 channel-number="406" tvg-id="406" tvg-name="广东卫视4K超高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/GuangDong.png" group-title="卫视超高清" zz-definition="UHD",广东卫视4K超高清
+http://192.168.1.101:5140/rtp/239.3.1.27:2000
+#EXTINF:-1 channel-number="407" tvg-id="407" tvg-name="江苏卫视4K超高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/JiangSu.png" group-title="卫视超高清" zz-definition="UHD",江苏卫视4K超高清
+http://192.168.1.101:5140/rtp/239.3.1.113:3003
+#EXTINF:-1 channel-number="408" tvg-id="408" tvg-name="深圳卫视4K超高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/ShenZhen.png" group-title="卫视超高清" zz-definition="UHD",深圳卫视4K超高清
+http://192.168.1.101:5140/rtp/239.3.1.28:2000
+#EXTINF:-1 channel-number="409" tvg-id="409" tvg-name="东方卫视4K超高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/DongFang.png" group-title="卫视超高清" zz-definition="UHD",东方卫视4K超高清
+http://192.168.1.101:5140/rtp/239.3.1.119:3006
+#EXTINF:-1 channel-number="410" tvg-id="410" tvg-name="浙江卫视4K超高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/ZheJiang.png" group-title="卫视超高清" zz-definition="UHD",浙江卫视4K超高清
+http://192.168.1.101:5140/rtp/239.3.1.114:3004
+#EXTINF:-1 channel-number="411" tvg-id="411" tvg-name="山东卫视4K超高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/ShanDong.png" group-title="卫视超高清" zz-definition="UHD",山东卫视4K超高清
+http://192.168.1.101:5140/rtp/239.3.1.144:3005
+#EXTINF:-1 channel-number="412" tvg-id="412" tvg-name="四川卫视4K超高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/SiChuan.png" group-title="卫视超高清" zz-definition="UHD",四川卫视4K超高清
+http://192.168.1.101:5140/rtp/239.3.1.131:3001
+#EXTINF:-1 tvg-name="陕西卫视",陕西卫视[高清]
+http://192.168.1.101:5140/rtp/239.3.1.203:8220
+#EXTINF:-1 tvg-name="内蒙古卫视",内蒙古卫视[高清]
+http://192.168.1.101:5140/rtp/239.3.1.204:8224
+#EXTINF:-1 tvg-name="旅游卫视",海南卫视[高清]
+http://192.168.1.101:5140/rtp/239.3.1.205:8228
+#EXTINF:-1 tvg-chno="415", 贵州卫视4K超高清
+http://192.168.1.101:5140/rtp/239.3.1.170:3007
+#EXTINF:-1 tvg-chno="414", 辽宁卫视4K超高清
+http://192.168.1.101:5140/rtp/239.3.1.171:3008
+#EXTINF:-1 tvg-chno="417", 江西卫视4K超高清
+http://192.168.1.101:5140/rtp/239.3.1.176:3010
+#EXTINF:-1 tvg-chno="416", 重庆卫视4K超高清
+http://192.168.1.101:5140/rtp/239.3.1.177:3009
+#EXTINF:-1 tvg-chno="413", 天津卫视4K超高清
+http://192.168.1.101:5140/rtp/239.3.1.178:3011
+
+#EXTINF:-1 channel-number="19" tvg-id="19" tvg-name="聚鲨环球精选" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/GouWu_JuShaHuanQiuJingXuan.png" group-title="购物" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226114/10000100000000060000000000930190_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",聚鲨环球精选
+http://192.168.1.101:5140/rtp/239.3.1.179:8001
+#EXTINF:-1 channel-number="20" tvg-id="20" tvg-name="央广购物" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/GouWu_YangGuangGouWu.png" group-title="购物" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226146/10000100000000060000000001189968_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",央广购物
+http://192.168.1.101:5140/rtp/239.3.1.222:8001
+#EXTINF:-1 channel-number="32" tvg-id="32" tvg-name="优购物" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/GouWu_YouGouWu.png" group-title="购物" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226152/10000100000000060000000001234685_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",优购物
+http://192.168.1.101:5140/rtp/239.3.1.180:8001
+#EXTINF:-1 channel-number="43" tvg-id="43" tvg-name="央广购物精选" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/GouWu_YangGuangGouWu.png" group-title="购物" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226159/10000100000000060000000001189974_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",央广购物精选
+http://192.168.1.101:5140/rtp/239.3.1.223:8001
+#EXTINF:-1 channel-number="49" tvg-id="49" tvg-name="聚鲨环球" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/GouWu_JuShaHuanQiuJingXuan.png" group-title="购物" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226166/10000100000000060000000001476155_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",聚鲨环球
+http://192.168.1.101:5140/rtp/239.3.1.160:8001
+
+#EXTINF:-1 channel-number="34" tvg-id="34" tvg-name="萌宠TV" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/BJIPTV_MengChongTV.png" group-title="轮播" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226071/10000100000000060000000000405011_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",萌宠TV
+http://192.168.1.101:5140/rtp/239.3.1.102:8001
+#EXTINF:-1 channel-number="36" tvg-id="36" tvg-name="淘Baby" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/BJIPTV_TaoBABY.png" group-title="轮播" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226053/10000100000000060000000000362332_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",淘Baby
+http://192.168.1.101:5140/rtp/239.3.1.238:8001
+#EXTINF:-1 channel-number="37" tvg-id="37" tvg-name="淘剧场" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/BJIPTV_TaoJuChang.png" group-title="轮播" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226005/10000100000000060000000000285122_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",淘剧场
+http://192.168.1.101:5140/rtp/239.3.1.95:8001
+#EXTINF:-1 channel-number="38" tvg-id="38" tvg-name="淘电影" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/BJIPTV_TaoDianYing.png" group-title="轮播" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221225965/10000100000000060000000000157832_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",淘电影
+http://192.168.1.101:5140/rtp/239.3.1.250:8001
+#EXTINF:-1 channel-number="39" tvg-id="39" tvg-name="淘娱乐" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/BJIPTV_TaoYuLe.png" group-title="轮播" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226073/10000100000000060000000000405013_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",淘娱乐
+http://192.168.1.101:5140/rtp/239.3.1.100:8001
+#EXTINF:-1 channel-number="40" tvg-id="40" tvg-name="4K超清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/BJIPTV_4KChaoQing.png" group-title="轮播" zz-definition="UHD",4K超清
+http://192.168.1.101:5140/rtp/239.3.1.249:8001
 #EXTINF:-1 channel-number="201" tvg-id="201" tvg-name="收视指南" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/IPTV_ShouShiZhiNan.png" group-title="轮播" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221225853/10000100000000060000000000025076_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",收视指南
 http://192.168.1.101:5140/rtp/239.3.1.193:8012
 #EXTINF:-1 channel-number="202" tvg-id="202" tvg-name="热播剧场" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/IPTV_ReBoJuChang.png" group-title="轮播" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221225855/10000100000000060000000000025078_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",热播剧场
@@ -146,38 +195,6 @@ http://192.168.1.101:5140/rtp/239.3.1.195:9024
 http://192.168.1.101:5140/rtp/239.3.1.196:9012
 #EXTINF:-1 channel-number="207" tvg-id="207" tvg-name="少儿动画" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/IPTV_ShaoErDongHua.png" group-title="轮播" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221225859/10000100000000060000000000025083_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",少儿动画
 http://192.168.1.101:5140/rtp/239.3.1.199:9000
-#EXTINF:-1 channel-number="301" tvg-id="301" tvg-name="房山电视台" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/QuXian_FangShan.png" group-title="区县" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226077/10000100000000060000000000405017_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",房山电视台
-http://192.168.1.101:5140/rtp/239.3.1.96:8001
-#EXTINF:-1 channel-number="302" tvg-id="302" tvg-name="北京朝阳" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/QuXian_ChaoYang.png" group-title="区县" zz-definition="HD",北京朝阳
-http://192.168.1.101:5140/rtp/239.3.1.163:8001
-#EXTINF:-1 channel-number="303" tvg-id="303" tvg-name="密云电视台" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/QuXian_MiYun.png" group-title="区县" zz-definition="HD",密云电视台
-http://192.168.1.101:5140/rtp/239.3.1.154:8001
-#EXTINF:-1 channel-number="304" tvg-id="304" tvg-name="通州电视台" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/QuXian_TongZhou.png" group-title="区县" zz-definition="HD",通州电视台
-http://192.168.1.101:5140/rtp/239.3.1.221:8001
-#EXTINF:-1 channel-number="305" tvg-id="305" tvg-name="延庆电视台" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/QuXian_YanQing.png" group-title="区县" zz-definition="SD",延庆电视台
-http://192.168.1.101:5140/rtp/239.3.1.187:8001
-#EXTINF:-1 channel-number="306" tvg-id="306" tvg-name="门头沟电视台" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/QuXian_MenTouGou.png" group-title="区县" zz-definition="HD",门头沟电视台
-http://192.168.1.101:5140/rtp/239.3.1.59:8001
-#EXTINF:-1 channel-number="307" tvg-id="307" tvg-name="平谷电视台" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/QuXian_PingGu.png" group-title="区县" zz-definition="HD",平谷电视台
-http://192.168.1.101:5140/rtp/239.3.1.23:8001
-#EXTINF:-1 channel-number="320" tvg-id="320" tvg-name="快乐垂钓" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/HuNan_KuaiLeChuiDiao.png" group-title="体验" zz-definition="HD",快乐垂钓
-http://192.168.1.101:5140/rtp/239.3.1.164:8001
-#EXTINF:-1 channel-number="341" tvg-id="341" tvg-name="CCTV-4欧洲高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CCTV-4-EUO.png" group-title="央视" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226138/10000100000000060000000001154838_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-4欧洲高清
-http://192.168.1.101:5140/rtp/239.3.1.213:4220
-#EXTINF:-1 channel-number="342" tvg-id="342" tvg-name="CCTV-4美洲高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CCTV-4-AME.png" group-title="央视" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226149/10000100000000060000000001154841_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-4美洲高清
-http://192.168.1.101:5140/rtp/239.3.1.214:4220
-#EXTINF:-1 channel-number="343" tvg-id="343" tvg-name="CGTN 英语高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CGTN.png" group-title="CGTN" zz-definition="HD" zz-raw-name="CGTN英语" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226151/10000100000000060000000001154843_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CGTN 英语高清
-http://192.168.1.101:5140/rtp/239.3.1.215:4220
-#EXTINF:-1 channel-number="344" tvg-id="344" tvg-name="CGTN 英文纪录高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CGTN-Doc.png" group-title="CGTN" zz-definition="HD" zz-raw-name="CGTN英文纪录" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226153/10000100000000060000000001154845_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CGTN 英文纪录高清
-http://192.168.1.101:5140/rtp/239.3.1.216:4220
-#EXTINF:-1 channel-number="345" tvg-id="345" tvg-name="CGTN 西班牙语高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CGTN-Espanol.png" group-title="CGTN" zz-definition="HD" zz-raw-name="CGTN西班牙语" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226140/10000100000000060000000001154848_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CGTN 西班牙语高清
-http://192.168.1.101:5140/rtp/239.3.1.217:4220
-#EXTINF:-1 channel-number="346" tvg-id="346" tvg-name="CGTN 法语高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CGTN-Francis.png" group-title="CGTN" zz-definition="HD" zz-raw-name="CGTN法语" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226142/10000100000000060000000001154852_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CGTN 法语高清
-http://192.168.1.101:5140/rtp/239.3.1.218:4220
-#EXTINF:-1 channel-number="347" tvg-id="347" tvg-name="CGTN 阿拉伯语高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CGTN-Arabic.png" group-title="CGTN" zz-definition="HD" zz-raw-name="CGTN阿拉伯语" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226155/10000100000000060000000001154853_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CGTN 阿拉伯语高清
-http://192.168.1.101:5140/rtp/239.3.1.219:4220
-#EXTINF:-1 channel-number="348" tvg-id="348" tvg-name="CGTN 俄语高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CGTN-Russian.png" group-title="CGTN" zz-definition="HD" zz-raw-name="CGTN俄语" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226144/10000100000000060000000001154854_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CGTN 俄语高清
-http://192.168.1.101:5140/rtp/239.3.1.220:4220
 #EXTINF:-1 channel-number="349" tvg-id="349" tvg-name="重温经典" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/IPTV_ChongWenJingDian.png" group-title="轮播" zz-definition="HD",重温经典
 http://192.168.1.101:5140/rtp/239.3.1.25:8001
 #EXTINF:-1 channel-number="351" tvg-id="351" tvg-name="城市剧场" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/IPTV_ChengShiJuChang.png" group-title="轮播" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226037/10000100000000060000000000285839_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",城市剧场
@@ -238,24 +255,37 @@ http://192.168.1.101:5140/rtp/239.3.1.93:4120
 http://192.168.1.101:5140/rtp/239.3.1.94:4120
 #EXTINF:-1 channel-number="401" tvg-id="401" tvg-name="爱上4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/AiShang4K.png" group-title="轮播" zz-definition="UHD",爱上4K
 http://192.168.1.101:5140/rtp/239.3.1.236:2000
-#EXTINF:-1 channel-number="405" tvg-id="405" tvg-name="湖南卫视4K超高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/HuNan.png" group-title="卫视超高清" zz-definition="UHD",湖南卫视4K超高清
-http://192.168.1.101:5140/rtp/239.3.1.112:3002
-#EXTINF:-1 channel-number="406" tvg-id="406" tvg-name="广东卫视4K超高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/GuangDong.png" group-title="卫视超高清" zz-definition="UHD",广东卫视4K超高清
-http://192.168.1.101:5140/rtp/239.3.1.27:2000
-#EXTINF:-1 channel-number="407" tvg-id="407" tvg-name="江苏卫视4K超高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/JiangSu.png" group-title="卫视超高清" zz-definition="UHD",江苏卫视4K超高清
-http://192.168.1.101:5140/rtp/239.3.1.113:3003
-#EXTINF:-1 channel-number="408" tvg-id="408" tvg-name="深圳卫视4K超高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/ShenZhen.png" group-title="卫视超高清" zz-definition="UHD",深圳卫视4K超高清
-http://192.168.1.101:5140/rtp/239.3.1.28:2000
-#EXTINF:-1 channel-number="409" tvg-id="409" tvg-name="东方卫视4K超高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/DongFang.png" group-title="卫视超高清" zz-definition="UHD",东方卫视4K超高清
-http://192.168.1.101:5140/rtp/239.3.1.119:3006
-#EXTINF:-1 channel-number="410" tvg-id="410" tvg-name="浙江卫视4K超高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/ZheJiang.png" group-title="卫视超高清" zz-definition="UHD",浙江卫视4K超高清
-http://192.168.1.101:5140/rtp/239.3.1.114:3004
-#EXTINF:-1 channel-number="411" tvg-id="411" tvg-name="山东卫视4K超高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/ShanDong.png" group-title="卫视超高清" zz-definition="UHD",山东卫视4K超高清
-http://192.168.1.101:5140/rtp/239.3.1.144:3005
-#EXTINF:-1 channel-number="412" tvg-id="412" tvg-name="四川卫视4K超高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/SiChuan.png" group-title="卫视超高清" zz-definition="UHD",四川卫视4K超高清
-http://192.168.1.101:5140/rtp/239.3.1.131:3001
-#EXTINF:-1 channel-number="421" tvg-id="421" tvg-name="北京卫视4K超高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/BeiJing.png" group-title="北京超高清" zz-definition="UHD" zz-raw-name="BRTV北京卫视超高清HDR",北京卫视4K超高清
-http://192.168.1.101:5140/rtp/239.3.1.118:8001
+
+#EXTINF:-1 channel-number="66" tvg-id="66" tvg-name="睛彩竞技" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/CBC_JingCaiJingJi.png" group-title="体验" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226160/10000100000000060000000001464323_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",睛彩竞技
+http://192.168.1.101:5140/rtp/239.3.1.125:8001
+#EXTINF:-1 channel-number="67" tvg-id="67" tvg-name="睛彩篮球" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/CBC_JingCaiLanQiu.png" group-title="体验" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226162/10000100000000060000000001464344_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",睛彩篮球
+http://192.168.1.101:5140/rtp/239.3.1.126:8001
+#EXTINF:-1 channel-number="68" tvg-id="68" tvg-name="睛彩青少" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/CBC_JingCaiQingShao.png" group-title="体验" zz-definition="HD" zz-raw-name="睛彩羽毛球" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226175/10000100000000060000000001464349_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",睛彩青少
+http://192.168.1.101:5140/rtp/239.3.1.127:8001
+#EXTINF:-1 channel-number="69" tvg-id="69" tvg-name="睛彩广场舞" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/CBC_JingCaiGuangChangWu.png" group-title="体验" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226164/10000100000000060000000001464351_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",睛彩广场舞
+http://192.168.1.101:5140/rtp/239.3.1.128:8001
+#EXTINF:-1 channel-number="320" tvg-id="320" tvg-name="快乐垂钓" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/HuNan_KuaiLeChuiDiao.png" group-title="体验" zz-definition="HD",快乐垂钓
+http://192.168.1.101:5140/rtp/239.3.1.164:8001
+
+#EXTINF:-1 channel-number="301" tvg-id="301" tvg-name="房山电视台" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/QuXian_FangShan.png" group-title="区县" zz-definition="HD" catchup="default" catchup-source="http://192.168.1.101:5140/rtsp/61.135.88.136/TVOD/88888892/224/3221226077/10000100000000060000000000405017_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",房山电视台
+http://192.168.1.101:5140/rtp/239.3.1.96:8001
+#EXTINF:-1 channel-number="302" tvg-id="302" tvg-name="北京朝阳" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/QuXian_ChaoYang.png" group-title="区县" zz-definition="HD",北京朝阳
+http://192.168.1.101:5140/rtp/239.3.1.163:8001
+#EXTINF:-1 channel-number="303" tvg-id="303" tvg-name="密云电视台" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/QuXian_MiYun.png" group-title="区县" zz-definition="HD",密云电视台
+http://192.168.1.101:5140/rtp/239.3.1.154:8001
+#EXTINF:-1 channel-number="304" tvg-id="304" tvg-name="通州电视台" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/QuXian_TongZhou.png" group-title="区县" zz-definition="HD",通州电视台
+http://192.168.1.101:5140/rtp/239.3.1.221:8001
+#EXTINF:-1 channel-number="305" tvg-id="305" tvg-name="延庆电视台" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/QuXian_YanQing.png" group-title="区县" zz-definition="SD",延庆电视台
+http://192.168.1.101:5140/rtp/239.3.1.187:8001
+#EXTINF:-1 channel-number="306" tvg-id="306" tvg-name="门头沟电视台" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/QuXian_MenTouGou.png" group-title="区县" zz-definition="HD",门头沟电视台
+http://192.168.1.101:5140/rtp/239.3.1.59:8001
+#EXTINF:-1 channel-number="307" tvg-id="307" tvg-name="平谷电视台" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/QuXian_PingGu.png" group-title="区县" zz-definition="HD",平谷电视台
+http://192.168.1.101:5140/rtp/239.3.1.23:8001
+
+#EXTINF:-1 tvg-chno="515", VBR测试-1
+http://192.168.1.101:5140/rtp/239.3.1.139:8001
+#EXTINF:-1 tvg-chno="502", VBR测试-2
+http://192.168.1.101:5140/rtp/239.3.1.140:8001
 
 #EXTINF:-1 tvg-name="CHC动作电影",CHC动作电影[高清]
 http://192.168.1.101:5140/rtp/239.3.1.106:8001
@@ -265,27 +295,3 @@ http://192.168.1.101:5140/rtp/239.3.1.107:8001
 http://192.168.1.101:5140/rtp/239.3.1.108:8001
 #EXTINF:-1 tvg-name="环球旅游",环球旅游[高清]
 http://192.168.1.101:5140/rtp/239.3.1.109:8001
-
-#EXTINF:-1 tvg-name="陕西卫视",陕西卫视[高清]
-http://192.168.1.101:5140/rtp/239.3.1.203:8220
-#EXTINF:-1 tvg-name="内蒙古卫视",内蒙古卫视[高清]
-http://192.168.1.101:5140/rtp/239.3.1.204:8224
-#EXTINF:-1 tvg-name="旅游卫视",海南卫视[高清]
-http://192.168.1.101:5140/rtp/239.3.1.205:8228
-#EXTINF:-1 tvg-name="CCTV16",CCTV-16 奥林匹克[超清HDR]
-http://192.168.1.101:5140/rtp/239.3.1.206:8001
-
-#EXTINF:-1 tvg-chno="515", VBR测试-1
-http://192.168.1.101:5140/rtp/239.3.1.139:8001
-#EXTINF:-1 tvg-chno="502", VBR测试-2
-http://192.168.1.101:5140/rtp/239.3.1.140:8001
-#EXTINF:-1 tvg-chno="415", 贵州卫视4K超高清
-http://192.168.1.101:5140/rtp/239.3.1.170:3007
-#EXTINF:-1 tvg-chno="414", 辽宁卫视4K超高清
-http://192.168.1.101:5140/rtp/239.3.1.171:3008
-#EXTINF:-1 tvg-chno="417", 江西卫视4K超高清
-http://192.168.1.101:5140/rtp/239.3.1.176:3010
-#EXTINF:-1 tvg-chno="416", 重庆卫视4K超高清
-http://192.168.1.101:5140/rtp/239.3.1.177:3009
-#EXTINF:-1 tvg-chno="413", 天津卫视4K超高清
-http://192.168.1.101:5140/rtp/239.3.1.178:3011

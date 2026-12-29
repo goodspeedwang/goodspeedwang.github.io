@@ -1,3 +1,5 @@
+import json
+import os
 import re
 import subprocess
 import sys
@@ -11,6 +13,8 @@ REMOTE_URLS = [
     "https://raw.githubusercontent.com/qwerttvv/Beijing-IPTV/refs/heads/master/IPTV-Unicom.m3u",
     "https://raw.githubusercontent.com/islercn/BeiJing-Unicom-IPTV-List/refs/heads/master/iptv.m3u",
 ]  # 远程节目单（多个来源取并集，重复地址以先出现的为准）
+CACHE_FILE = "cache/remote.m3u.json"                      # 远程节目单缓存（cache/ 已加入 .gitignore）
+CACHE_DAYS = 7                                            # 缓存有效期（天），期内不重复下载和检测
 OUT_HTML = "temp.html"                                    # 输出文件
 BASE_URL = "http://192.168.10.30:5140/rtp/"               # rtp 地址前缀（用于生成可点击链接）
 CHECK_TIMEOUT = 3                                         # 可用性检测超时（秒）
@@ -78,6 +82,40 @@ def fetch(url):
         return data
     raise RuntimeError("所有地址均下载失败，请检查网络或代理设置")
 
+def load_cache():
+    """读取远程节目单缓存；不存在或损坏时返回空 dict。"""
+    try:
+        with open(CACHE_FILE, encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return {}
+
+def save_cache(data):
+    os.makedirs(os.path.dirname(CACHE_FILE), exist_ok=True)
+    with open(CACHE_FILE, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False)
+
+def fetch_remote_texts(cache):
+    """返回 ({url: 内容}, changed, 说明)。
+
+    - 缓存未超过 CACHE_DAYS 天且覆盖全部 REMOTE_URLS：直接复用，视为无变化。
+    - 缓存过期：重新下载，与旧内容逐字比较；内容一致则刷新缓存时间并视为无变化。
+    """
+    cached = cache.get("urls", {})
+    age = time.time() - cache.get("fetched_at", 0)
+    if 0 <= age < CACHE_DAYS * 86400 and all(url in cached for url in REMOTE_URLS):
+        return {url: cached[url] for url in REMOTE_URLS}, False, f"使用 {CACHE_DAYS} 天内缓存（{age / 86400:.1f} 天前下载）"
+
+    texts = {}
+    changed = False
+    for url in REMOTE_URLS:
+        data = fetch(url)
+        if cached.get(url) != data:
+            changed = True
+        texts[url] = data
+    save_cache({"fetched_at": time.time(), "urls": texts})
+    return texts, changed, ("远程节目单有变化" if changed else "远程节目单无变化，已刷新缓存时间")
+
 def check_available(url, timeout=CHECK_TIMEOUT, attempts=CHECK_ATTEMPTS):
     """通过代理探测地址是否有数据流，收到至少一个 MPEG-TS 包即视为可用。
 
@@ -118,13 +156,17 @@ def check_all(addrs):
     return available
 
 def status_html(ok):
+    if ok is None:
+        return '<span class="skip" title="未检测">—</span>'
     return '<span class="ok" title="可用">✓</span>' if ok else '<span class="bad" title="不可用">✗</span>'
 
-# 1. 下载并合并远程节目单（仅在内存中）
+# 1. 加载远程节目单（7 天缓存，无变化则不做可用性检测）
+remote_texts, changed, note = fetch_remote_texts(load_cache())
+print(note)
 remote = {}
 remote_entries = {}
 for url in REMOTE_URLS:
-    for addr, entry in build_entries(fetch(url)).items():
+    for addr, entry in build_entries(remote_texts[url]).items():
         remote_entries.setdefault(addr, entry)
         remote.setdefault(addr, parse_name(entry[0]))
 
@@ -140,11 +182,15 @@ new_addrs = sorted(remote_set - local_set, key=sort_key)
 # 本地有、远程没有的（可能下线的，附在另一栏便于对照）
 gone_addrs = sorted(local_set - remote_set, key=sort_key)
 
-# 3.5 检测两侧地址是否可用（代理同时只允许少量流，逐条探测避免并发触发 503）
-available = check_all(new_addrs + gone_addrs)
+# 3.5 仅远程有变化时才检测两侧地址（代理同时只允许少量流，逐条探测避免并发触发 503）
+if changed and (new_addrs or gone_addrs):
+    available = check_all(new_addrs + gone_addrs)
+else:
+    print("远程无变化，跳过可用性检测")
+    available = {}
 
 # 3.6 将检测通过的新频道追加到 base.m3u8（保留远程 #EXTINF，地址统一写成 rtp://）
-to_add = [addr for addr in new_addrs if available[addr]]
+to_add = [addr for addr in new_addrs if available.get(addr)]
 if AUTO_APPEND and to_add:
     with open(BASE_FILE, "rb") as f:
         f.seek(0, 2)
@@ -185,6 +231,7 @@ html.append(".copy:hover{color:#3a9c3a}")
 html.append(".copy.copied{color:#3a9c3a}")
 html.append(".ok{color:#2e9e4f;font-weight:bold;font-size:16px}")
 html.append(".bad{color:#e04444;font-weight:bold;font-size:16px}")
+html.append(".skip{color:#999;font-weight:bold;font-size:16px}")
 html.append("@media(max-width:720px){.wrap{flex-direction:column}}")
 html.append("</style></head><body>")
 html.append("<script>")
@@ -197,25 +244,25 @@ html.append("  });")
 html.append("}")
 html.append("</script>")
 html.append(f"<h1>IPTV 新节目单对比：远程 vs {BASE_FILE}</h1>")
-html.append(f"<p>对比基于 rtp 地址（形如 <code>239.3.1.63:8116</code>），合并 {len(REMOTE_URLS)} 个远程来源，列出远程相对本地新出现 / 消失的电台。点击 📋 复制带代理的地址；✓ 表示可用（新出现的可用频道已自动追加到 {BASE_FILE}），✗ 表示不可用。</p>")
+html.append(f"<p>对比基于 rtp 地址（形如 <code>239.3.1.63:8116</code>），合并 {len(REMOTE_URLS)} 个远程来源，列出远程相对本地新出现 / 消失的电台。点击 📋 复制带代理的地址；✓ 表示可用（新出现的可用频道已自动追加到 {BASE_FILE}），✗ 表示不可用，— 表示远程无变化未检测。{note}。</p>")
 html.append("<div class=\"wrap\">")
 
 html.append("<div class=\"card\">")
-new_ok = sum(available[a] for a in new_addrs)
+new_ok = sum(bool(available.get(a)) for a in new_addrs)
 html.append(f"<h2>远程新出现的电台 <span class=\"count\">{len(new_addrs)} 条（可用 {new_ok}）</span></h2>")
 html.append("<table><tr><th>#</th><th>频道</th><th>rtp 地址</th><th>状态</th></tr>")
 for i, addr in enumerate(new_addrs, 1):
     url = BASE_URL + addr
-    html.append(f"<tr><td>{i}</td><td>{remote.get(addr,'?')}</td><td class=\"addr\">{url}<span class=\"copy\" data-url=\"{url}\" onclick=\"copyUrl(this)\" title=\"复制\">📋</span></td><td>{status_html(available[addr])}</td></tr>")
+    html.append(f"<tr><td>{i}</td><td>{remote.get(addr,'?')}</td><td class=\"addr\">{url}<span class=\"copy\" data-url=\"{url}\" onclick=\"copyUrl(this)\" title=\"复制\">📋</span></td><td>{status_html(available.get(addr))}</td></tr>")
 html.append("</table></div>")
 
 html.append("<div class=\"card\">")
-gone_ok = sum(available[a] for a in gone_addrs)
+gone_ok = sum(bool(available.get(a)) for a in gone_addrs)
 html.append(f"<h2>本地有但远程消失的 <span class=\"count\">{len(gone_addrs)} 条（可用 {gone_ok}）</span></h2>")
 html.append("<table><tr><th>#</th><th>频道</th><th>rtp 地址</th><th>状态</th></tr>")
 for i, addr in enumerate(gone_addrs, 1):
     url = BASE_URL + addr
-    html.append(f"<tr><td>{i}</td><td>{local.get(addr,'?')}</td><td class=\"addr\">{url}<span class=\"copy\" data-url=\"{url}\" onclick=\"copyUrl(this)\" title=\"复制\">📋</span></td><td>{status_html(available[addr])}</td></tr>")
+    html.append(f"<tr><td>{i}</td><td>{local.get(addr,'?')}</td><td class=\"addr\">{url}<span class=\"copy\" data-url=\"{url}\" onclick=\"copyUrl(this)\" title=\"复制\">📋</span></td><td>{status_html(available.get(addr))}</td></tr>")
 html.append("</table></div>")
 
 html.append("</div></body></html>")

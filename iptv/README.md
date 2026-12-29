@@ -11,7 +11,7 @@
 | `build.py` | 基于 `base.m3u8` 和 `base.extra.m3u8` 生成带代理前缀的播放列表 |
 | `me.m3u8` / `me.extra.m3u8` | 给自己用的主列表与备选列表（南边代理 `192.168.10.30:5140`） |
 | `parents.m3u8` / `parents.extra.m3u8` | 给父母用的主列表与备选列表（北边代理 `192.168.1.101:5140`） |
-| `iptv_update.py` | 对比远程节目单并检测可用性，把新增可用频道追加到 `base.m3u8` 后重新执行 `build.py` |
+| `iptv_update.py` | 对比远程节目单并检测可用性，把新增可用频道追加到 `base.m3u8` 后重新执行 `build.py`；远程 m3u 缓存 7 天（`cache/remote.m3u.json`），无变化则跳过检测 |
 
 ## 生成播放列表
 
