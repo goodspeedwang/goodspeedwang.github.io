@@ -8,7 +8,6 @@ import urllib.request
 
 # 配置（可直接修改）
 BASE_FILE = "base.m3u8"                                   # 本地基准频道列表
-EXTRA_FILE = "base.extra.m3u8"                            # 本地备选频道列表（对比时也算本地已有）
 BUILD_SCRIPT = "build.py"                                 # 根据 BASE_FILE 分发到各代理播放列表的脚本
 REMOTE_URLS = [
     "https://raw.githubusercontent.com/qwerttvv/Beijing-IPTV/refs/heads/master/IPTV-Unicom.m3u",
@@ -172,14 +171,13 @@ for url in REMOTE_URLS:
         remote_entries.setdefault(addr, entry)
         remote.setdefault(addr, parse_name(entry[0]))
 
-# 2. 解析本地（主列表 + 备选池都算本地已有，避免已移出的频道被当成新频道重新追加）
+# 2. 解析本地基准列表
 local = {}
-for path in (BASE_FILE, EXTRA_FILE):
-    try:
-        with open(path, encoding="utf-8", errors="ignore") as f:
-            local.update(build_map(f.read()))
-    except FileNotFoundError:
-        pass
+try:
+    with open(BASE_FILE, encoding="utf-8", errors="ignore") as f:
+        local.update(build_map(f.read()))
+except FileNotFoundError:
+    pass
 
 local_set = set(local)
 remote_set = set(remote)
@@ -250,8 +248,8 @@ html.append("    setTimeout(()=>{btn.textContent=old; btn.classList.remove('copi
 html.append("  });")
 html.append("}")
 html.append("</script>")
-html.append(f"<h1>IPTV 新节目单对比：远程 vs {BASE_FILE} + {EXTRA_FILE}</h1>")
-html.append(f"<p>对比基于 rtp 地址（形如 <code>239.3.1.63:8116</code>），合并 {len(REMOTE_URLS)} 个远程来源，本地范围含 {BASE_FILE} 与 {EXTRA_FILE}，列出远程相对本地新出现 / 消失的电台。点击 📋 复制带代理的地址；✓ 表示可用（新出现的可用频道已自动追加到 {BASE_FILE}），✗ 表示不可用，— 表示远程无变化未检测。{note}。</p>")
+html.append(f"<h1>IPTV 新节目单对比：远程 vs {BASE_FILE}</h1>")
+html.append(f"<p>对比基于 rtp 地址（形如 <code>239.3.1.63:8116</code>），合并 {len(REMOTE_URLS)} 个远程来源，列出远程相对 {BASE_FILE} 新出现 / 消失的电台。点击 📋 复制带代理的地址；✓ 表示可用（新出现的可用频道已自动追加到 {BASE_FILE}），✗ 表示不可用，— 表示远程无变化未检测。{note}。</p>")
 html.append("<div class=\"wrap\">")
 
 html.append("<div class=\"card\">")
